@@ -93,7 +93,7 @@
 対象のプレイヤーを選んでください
 
 < GAME_MESSAGE_CHOOSEMOVEPANEL >
-移動先のパネルを選んでください
+移動先のマスを選んでください
 
 < GAME_MESSAGE_HOMESTOP >
 ホームに止まりますか？

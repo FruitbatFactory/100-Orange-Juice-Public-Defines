@@ -118,3 +118,11 @@ descr=當前場地將隨機切換為另一個場地。\n\n頻率：每6輪
 < FIELDEVENT_CLASHOFCAKES >
 name=蛋糕
 descr=所有玩家獲得一張「魅櫻的假蛋糕」。\n\n頻率：每6輪
+
+< FIELDEVENT_TRICKANDTREAT >
+name=拿糖又搗蛋
+descr=所有玩家獲得一個萬聖節糖果。\n\n頻率：每3輪
+
+< FIELDEVENT_INGREDIENTS >
+name=甜點時間
+descr=所有玩家獲得一張「奇怪的食材」。\n\n頻率：每4輪

@@ -118,3 +118,11 @@ descr=Campo atual irá mudar para outro aleatório.\n\nFreqüência: A cada 6 ca
 < FIELDEVENT_CLASHOFCAKES >
 name=Bolos
 descr=Todos os jogadores receberão uma carta de "Bolo Falso da Mio".\n\nFreqüência: A cada 6 capítulos.
+
+< FIELDEVENT_TRICKANDTREAT >
+name=Gostosuras e Travessuras
+descr=Todos os jogadores receberão um doce de Halloween.\n\nFrequência: A cada três capítulos.
+
+< FIELDEVENT_INGREDIENTS >
+name=Hora da Sobremesa
+descr=Todos os jogadores receberão uma carta de "Ingrediente Curioso".\n\nfreqüência: A cada 4 capítulos.

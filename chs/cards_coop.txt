@@ -335,7 +335,7 @@ flavor=「撒丫子跑呀！」—米缪
 
 < CARD_HYPER_COOP_DARKL >
 name=露露是厄运之龙
-descr=只能在2HP及以下使用。\n随机获得以下一种效果：\n·投掷一枚骰子，所有敌人失去骰子点数×你的等级×2的STAR，然后你获得相同数量的STAR。\n·BOSS跳过下次行动。\n·所有敌人失去3点HP。
+descr=只能在HP不高于2时使用。\n随机获得以下一种效果：\n·投掷一枚骰子，所有敌人失去骰子点数×你的等级×2的STAR，然后你获得相同数量的STAR。\n·BOSS跳过下次行动。\n·所有敌人失去3点HP。
 flavor=「露露是……厄运之龙……」—黑暗露露
 
 < CARD_HYPER_COOP_GRAIN >
@@ -355,7 +355,7 @@ flavor=「你的手牌已经被我看透了。」—夏奈多
 
 < CARD_HYPER_COOP_SUISHOU >
 name=雪村流的架势
-descr=储备效果\n下次防御战斗伤害时，消除该伤害，并向对方造成等量伤害，上限为你当前的HP。\n倒下时效果结束。
+descr=储备效果\n下次防御战斗伤害时，消除该伤害，并向对方造成等量伤害，上限为你触发效果时的HP。\n闪避失败则立即倒下。\n倒下时效果结束。
 flavor=「雪村流可以化解一切攻击。」—水晶
 
 < CARD_BOSS_COOP_DOZE >
@@ -920,7 +920,7 @@ flavor=
 
 < CARD_BOSS_COOP_WIRELESS_CHICKEN >
 name=遥控鸡
-descr=如果BOSS的HP少于50%，BOSS及其他所有同伴ATK+2，直到BOSS的回合结束，并攻击所有3×3范围内的玩家。\nBOSS获得受影响的玩家数×10的STAR。
+descr=如果BOSS的HP少于50%，BOSS及其他盟友ATK+2，直到BOSS的回合结束，并攻击所有3×3范围内的玩家。\nBOSS获得受影响的玩家数×10的STAR。
 flavor=
 
 < CARD_BOSS_COOP_ROPO_BARRAGE >

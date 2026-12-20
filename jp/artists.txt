@@ -250,4 +250,16 @@ PHG
 < ARTIST_MECHARI >
 Mechari
 
+< ARTIST_RILO >
+riloyoy
+
+< ARTIST_DOUJINMELON >
+DoujinMelon
+
+< ARTIST_SHOPISTAR >
+Shopi Star
+
+< ARTIST_JADEN >
+JadenXD 
+
 [EOF]

@@ -861,7 +861,7 @@ flavor=「私　早々簡単には倒れませんことよ」 ―リンセ
 
 < CARD_HYPER_SUISHOU >
 name=雪村流の構え
-descr=ストック効果：次に自身がバトルで防御している際に受けるダメージを無効化し、そのダメージを発生させたユニットへ同量のダメージを与える。ダウンした時、この効果は失われる。
+descr=ストック効果：次に自身がバトルで防御している際に受けるダメージを無効化し、そのダメージを発生させたユニットへ同量のダメージを与える。回避に失敗するとダウンする。ダウンした時、この効果は失われる。
 flavor=「雪村流はすべての攻撃を受け流す」 ―スイショウ
 
 < CARD_HYPER_SUMMER2018_ATTACKER >
@@ -903,6 +903,50 @@ flavor=「そ　そのまんまお返ししちゃうよ！」 ―アル
 name=ミオのケーキ
 descr=以下のどちらかを選ぶ。\n・食べてランダムな効果を得る。\n・任意の敵に投げつけて1ダメージ与える（対象がいない時は代わりに食べる）。\nこのカードを使うことを妨げるユニット効果は無視される。
 flavor=「なんじゃこりゃー！　ゲロまずー！」 ―トモモ
+
+< CARD_WINTER2026_INGREDIENT >
+name=おかしな食材
+descr=このカードを使ったり、手札から強制的に取り除いたりできない。##(トリガー：{})：☆Xチャプター持続\nATK・DEF・EVD＋X。Xは、手札にあるトリガー条件を満たした「おかしな食材」カードの枚数と等しい。トリガー条件を満たした「おかしな食材」カードを全て捨てる。手札から強制的に取り除けない。このカードを使うことを妨げるユニット効果を無視する。
+flavor=
+
+< CARD_WINTER2026_INGREDIENT_TRIGGER_0 >
+野生ユニット1体を倒す
+
+< CARD_WINTER2026_INGREDIENT_TRIGGER_1 >
+カードを使う{0}
+
+< CARD_WINTER2026_INGREDIENT_TRIGGER_2 >
+ボーナスマスに止まる{0}
+
+< CARD_WINTER2026_INGREDIENT_TRIGGER_3 >
+ドロップマスに止まる{0}
+
+< CARD_WINTER2026_INGREDIENT_TRIGGER_4 >
+エネミーマスに止まる{0}
+
+< CARD_WINTER2026_INGREDIENT_TRIGGER_5 >
+ドローマスに止まる{0}
+
+< CARD_WINTER2026_INGREDIENT_TRIGGER_6 >
+ワープマスに止まる{0}
+
+< CARD_WINTER2026_INGREDIENT_TRIGGER_7 >
+ホームマスに止まる{0}
+
+< CARD_WINTER2026_INGREDIENT_TRIGGER_8 >
+HPを回復する{0}
+
+< CARD_WINTER2026_INGREDIENT_TRIGGER_9 >
+ダメージを受ける{0}
+
+< CARD_WINTER2026_INGREDIENT_TRIGGER_10 >
+カードを捨てる{0}
+
+< CARD_WINTER2026_INGREDIENT_TRIGGER_11 >
+ブーストカードかイベントカードを使う{0}
+
+< CARD_WINTER2026_INGREDIENT_TRIGGER_12 >
+バトルカードかトラップカードを使う{0}
 
 < CARD_CHAOS_ROOST >
 name=カオスな止まり木

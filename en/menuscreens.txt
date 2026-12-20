@@ -413,7 +413,7 @@ When carrying at least 500 Chocolate, store them at a home stop to prevent them 
 The sweets of the world have been saved!\n(For now, at least...)
 
 < PLAYMENU_EVENT_GAMESPLAYED >
-Games played: %d
+Games played: {}/{}
 
 < PLAYMENU_EVENT_BONUSITEMS >
 Bonus items: %d/%d
@@ -1162,6 +1162,24 @@ Hone your skills through the challenges to show Rinse what the 100% OJ club is c
 < PLAYMENU_EVENT_RESPLENDENTRIVALS_INSTRUCTION_COMPLETE >
 Congratulations! You have met Rinse's expectations and gained her approval! You can keep completing the event tasks to earn extra Oranges for each completed challenge.
 
+< PLAYMENU_EVENT_PURESPANIC_INSTRUCTION_MAIN >
+Panic in the kitchen! Help supply Chef with artistic ingredients!
+
+< PLAYMENU_EVENT_PURESPANIC_INSTRUCTION_01 >
+You can advance the event in any game mode by playing with the event mode active.
+
+< PLAYMENU_EVENT_PURESPANIC_INSTRUCTION_02 >
+The event adds a new Field Event to each match - Dessert Time! Every 4 chapters, all players receive a random Ingredient card.
+
+< PLAYMENU_EVENT_PURESPANIC_INSTRUCTION_03 >
+The card can played for free - but only after fulfilling its Trigger condition! Playing one will consume all your triggered Ingredient cards for extra power.
+
+< PLAYMENU_EVENT_PURESPANIC_INSTRUCTION_04 >
+Supply Chef with a lot of ingredients alongside the other kitchen helpers to help Pures weather the storm of hungry customers! Everyone's contribution counts!
+
+< PLAYMENU_EVENT_PURESPANIC_INSTRUCTION_COMPLETE >
+You have risen to the moment! A supply of unskilled labor has earned you access to practice your skills in the Pures staff room, as well as tasty treats. You can continue helping at Pures to earn more seasonal currency.
+
 < PLAYMENU_EVENT_NEXT_GOAL >
 Next goal:
 
@@ -1558,5 +1576,59 @@ Star Baker Breaker
 
 < EXPEDITE_TITLE_SCREEN>
 Expedite Title Screen
+
+< TITLE_SCREEN_SETTINGS > 
+Title Screen Settings
+
+< TITLE_SCREEN_BG_MODE >
+Mode
+
+< TITLE_SCREEN_BG_MODE_RANDOM >
+Random
+
+< TITLE_SCREEN_BG_MODE_SELECT >
+Select
+
+< TITLE_SCREEN_BG_MODE_DEGRADE >
+Dégradé
+
+< TITLE_SCREEN_BG_MODE_SELECTED >
+Selected
+
+< TITLE_SCREEN_BG_MODE_COLOR1 >
+Color 1
+
+< TITLE_SCREEN_BG_MODE_COLOR2 >
+Color 2
+
+< TITLE_SCREEN_BG_MODE_COLOR3 >
+Color 3
+
+< TITLE_SCREEN_BG_MODE_COLOR4 >
+Color 4
+
+< GAMEPLAY_UI >
+Gameplay UI
+
+< GAMEPLAY_UI_HAND_FORMAT >
+Hand Format
+
+< GAMEPLAY_UI_HAND_FAN >
+Fan
+
+< GAMEPLAY_UI_HAND_STRAIGHT >
+Straight
+
+< GAMEPLAY_UI_HAND_VSHAPE >
+V-Shape
+
+< GAMEPLAY_UI_HAND_WAVE >
+Wave
+
+< GAMEPLAY_UI_HAND_USHAPE >
+U-Shape
+
+< MUTE_ON_SPEEDUP >
+Mute on Speedup (Decreases crash chances)
 
 [EOF]

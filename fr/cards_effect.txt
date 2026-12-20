@@ -825,6 +825,10 @@ descr=Gagne (son Niv.) Étoiles en subissant des dégâts. Non cumulable.
 name=Demoiselle Impétueuse
 descr=Gagne (son Niv.) x2 Étoiles par point de dégât (max. 9) subi en combat. Si le gain d'étoiles ne rembourse pas le coût de la carte, le joueur récupère tous ses PV. L'effet disparaît en tombant KO.
 
+< CARD_EFFECT_WINTER2026_INGREDIENT >
+name=Gâteau de Noël de Pures
+descr=+1 ATK, DEF et EVD par unité.
+
 < CARD_EFFECT_CHAOS_GM_TRAPCARD >
 name=Carte Piège
 descr=Un piège aléatoire est posé sur une case au hasard.

@@ -413,7 +413,7 @@ OJ-ТЕКА
 Сладости всего мира были спасены!\n(По крайней мере пока...)
 
 < PLAYMENU_EVENT_GAMESPLAYED >
-Сыграно игр: %d
+Сыграно игр: {}/{}
 
 < PLAYMENU_EVENT_BONUSITEMS >
 Бонусные вещи: %d/%d
@@ -1558,5 +1558,59 @@ Star Baker Breaker
 
 < EXPEDITE_TITLE_SCREEN>
 Ускорить Стартовый Экран
+
+< TITLE_SCREEN_SETTINGS > 
+Настройки Стартового Экрана
+
+< TITLE_SCREEN_BG_MODE >
+Режим
+
+< TITLE_SCREEN_BG_MODE_RANDOM >
+Случайный
+
+< TITLE_SCREEN_BG_MODE_SELECT >
+На Выбор
+
+< TITLE_SCREEN_BG_MODE_DEGRADE >
+Градиент
+
+< TITLE_SCREEN_BG_MODE_SELECTED >
+Выбрано
+
+< TITLE_SCREEN_BG_MODE_COLOR1 >
+Цвет 1
+
+< TITLE_SCREEN_BG_MODE_COLOR2 >
+Цвет 2
+
+< TITLE_SCREEN_BG_MODE_COLOR3 >
+Цвет 3
+
+< TITLE_SCREEN_BG_MODE_COLOR4 >
+Цвет 4
+
+< GAMEPLAY_UI >
+Интерфейс Игры
+
+< GAMEPLAY_UI_HAND_FORMAT >
+Карты на Руках
+
+< GAMEPLAY_UI_HAND_FAN >
+Веером
+
+< GAMEPLAY_UI_HAND_STRAIGHT >
+Линией
+
+< GAMEPLAY_UI_HAND_VSHAPE >
+Галочкой
+
+< GAMEPLAY_UI_HAND_WAVE >
+Волной
+
+< GAMEPLAY_UI_HAND_USHAPE >
+Дугой
+
+< MUTE_ON_SPEEDUP >
+Глушить Игру при её Ускорении (Меньший шанс вылетов)
 
 [EOF]

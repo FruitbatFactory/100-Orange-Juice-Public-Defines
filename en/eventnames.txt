@@ -52,4 +52,7 @@ Chocolate for the Sweet Gods
 < EVENTNAME_SUMMER2026 >
 Resplendent Rivals
 
+< EVENTNAME_WINTER2026 >
+Pures Panic
+
 [EOF]

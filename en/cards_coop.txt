@@ -50,7 +50,7 @@ flavor="The Guild will betray you before too long... Keep that in mind." ―Sher
 
 < CARD_GIFT_COOP_POPPOTHESNATCHER >
 name=Poppo the Snatcher
-descr=Gain -1 DEF. Whenever passing an enemy on your turn, steal your Lvl x3 Stars from them. Cannot Norma while holding this card. This card is discarded upon KO.
+descr=Gain -1 DEF. When passing an enemy, steal (your Lvl) x3 Stars from them. Cannot Norma while holding this card. This card is discarded upon KO.
 flavor="Pokyakya!!" ―Poppo
 
 < CARD_TRAP_COOP_BANKOFPOPPO >
@@ -275,12 +275,12 @@ flavor="We are the strongest idols!" ―Sora & Sham
 
 < CARD_HYPER_COOP_FERNETNOBLE_AFFLUENCE >
 name=Affluence (X)
-descr=Fight all Bosses. They gain -X ATK, where X = Affluence level. You cannot attack. If you are not KO'd, the opponent gives you X x 20 Stars.\nIf not Affluence (4), you may instead pay this card's cost to upgrade it.\nIf not held by Fernet, this card becomes New Nobility.
+descr=Fight all Bosses. They gain -X ATK, where X = Affluence level. You cannot attack. If you are not KO'd, the opponent gives you X x20 Stars.\nIf not Affluence (4), you may instead pay this card's cost to upgrade it.\nIf not held by Fernet, this card becomes New Nobility.
 flavor="You wish to ask me for a favor...? My my, of course I'd be ever so happy to help a friend." ―Fernet
 
 < CARD_HYPER_COOP_FERNETNOBLE_AFFLUENCE_V >
 name=Affluence (%d)
-descr=Fight all Bosses. They gain -X ATK, where X = Affluence level. You cannot attack. If you are not KO'd, the opponent gives you X x 20 Stars.\nIf not Affluence (4), you may instead pay this card's cost to upgrade it.\nIf not held by Fernet, this card becomes New Nobility.
+descr=Fight all Bosses. They gain -X ATK, where X = Affluence level. You cannot attack. If you are not KO'd, the opponent gives you X x20 Stars.\nIf not Affluence (4), you may instead pay this card's cost to upgrade it.\nIf not held by Fernet, this card becomes New Nobility.
 flavor="You wish to ask me for a favor...? My my, of course I'd be ever so happy to help a friend." ―Fernet
 
 < CARD_HYPER_COOP_SHIFU >
@@ -355,7 +355,7 @@ flavor="I can see what cards you're holding." ―Kanata
 
 < CARD_HYPER_COOP_SUISHOU >
 name=Yukimura-Style Stance
-descr=Stock Effect: Next time you would take damage while defending in battle, cancel that damage and deal equal amount of damage to the unit that caused it, up to your current HP. This effect is removed upon KO.
+descr=Stock Effect: Next time you would take damage while defending in battle, cancel that damage and deal equal amount of damage to the unit that caused it, up to your current HP. If you fail an evasion, suffer KO. This effect is removed upon KO.
 flavor="The Yukimura Style turns every attack aside." ―Suishou
 
 < CARD_BOSS_COOP_DOZE >

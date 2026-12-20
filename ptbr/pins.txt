@@ -304,46 +304,111 @@ desc=Entregue a jogadores que jogaram bastante de Kyupita.\nEste é o broche che
 artist=Azurée
 
 < PIN_FLYING_SWEETCREATOR >
-name=Flying Sweet Creator
+name=Sweet Creator Voadora
 desc=Entregue a jogadores que jogaram bastante de Sweet Creator. Cuidado com o efeito borboleta!
 artist=Azurée
 
 < PIN_FLYING_SWEETMAKER >
-name=Flying Sweet Maker
+name=Sweet Maker Voadora
 desc=Entregue a jogadores que jogaram bastante de Sweet Maker. Doces fazem o mundo girar!
 artist=Azurée
 
 < PIN_FLYING_SWEETBLOGGER >
-name=Flying Sweet Blogger
+name=Sweet Blogger Voadora
 desc=Entregue a jogadores que jogaram bastante de Sweet Blogger. Vamos achar mais doces ótimos hoje!
 artist=Azurée
 
 < PIN_FLYING_REIKA >
-name=Flying Reika
+name=Reika Voadora
 desc=Entregue a jogadores que jogaram bastante de Reika. É outro dia pacífico no mundo.
 artist=Azurée
 
 < PIN_FLYING_MALT >
-name=Flying Malt
+name=Malt Voadora
 desc=Entregue a jogadores que jogaram bastante de Malt. Um brinde a um novo mundo!
 artist=Azurée
 
 < PIN_FLYING_SHIFU >
-name=Flying Shifu
+name=Shifu Voador
 desc=Entregue a jogadores que jogaram bastante de Shifu. Sempre em busca de um mundo perfeito.
 artist=Azurée
 
 < PIN_FLYING_MESCAL >
-name=Flying Mescal
+name=Mescal Voadora
 desc=Entregue a jogadores que jogaram bastante de Mescal. O que vamos jogar hoje?
 artist=Azurée
 
 < PIN_FLYING_WATTY >
-name=Flying Watty
+name=Watty Voadora
 desc=Entregue a jogadores que jogaram bastante de Watty. D-Desculpa se eu acidentalmente te nocautear...
 artist=Azurée
 
 < PIN_FLYING_POM >
-name=Flying Pomeranius
+name=Pomeranius Voador
 desc=Entregue a jogadores que jogaram bastante de Pomeranius. Ele é um bom garoto. 
 artist=Coffgirl
+
+< PIN_FLYING_BOURBON >
+name=Bourbon Voador
+desc=Entregue a jogadores que jogaram bastante de Bourbon. Junte-se à rebelião.
+artist=Azurée
+
+< PIN_FLYING_GRAIN >
+name=Grain Voador
+desc=Entregue a jogadores que jogaram bastante de Grain. Cuidado com o julgamento dele.
+artist=Azurée
+
+< PIN_FLYING_POYO >
+name=Poyo Voadora
+desc=Entregue a jogadores que jogaram bastante de Poyo. Agora é a hora dela de brilhar.
+artist=Azurée
+
+< PIN_FLYING_CHUU >
+name=Chuu Voadora
+desc=Entregue a jogadores que jogaram bastante de Chuu. Ela vai te ajudar a entrar um pouco no clima.
+artist=Azurée
+
+< PIN_FLYING_HARUKA >
+name=Haruka Voadora
+desc=Entregue a jogadores que jogaram bastante de Haruka. Este broche irá te alegrar!
+artist=Azurée
+
+< PIN_FLYING_KANATA >
+name=Kanata Voadora
+desc=Entregue a jogadores que jogaram bastante de Kanata. Você saberá quando ela estiver blefando?
+artist=Azurée
+
+< PIN_FLYING_POPOMI >
+name=Popomi Voadora
+desc=Entregue a jogadores que jogaram bastante de Popomi. Ela não terá que rolar dados com esse broche.
+artist=Azurée
+
+< PIN_FLYING_MIMOMO >
+name=Mimomo Voadora
+desc=Entregue a jogadores que jogaram bastante de Mimomo. Este broche tem um truque na manga.
+artist=Azurée
+
+< PIN_FLYING_KURIE >
+name=Kurie Voadora
+desc=Entregue a jogadores que jogaram bastante de Kurie. Persistente como uma professora.
+artist=Azurée
+
+< PIN_FLYING_RINSE >
+name=Rinse Voadora
+desc=Entregue a jogadores que jogaram bastante de Rinse. O Broche da Jovem Impetuosa.
+artist=Azurée
+
+< PIN_FLYING_SUISHOU >
+name=Suishou Voadora
+desc=Entregue a jogadores que jogaram bastante de Suishou. Não se preocupe, este broche não atacará de volta.
+artist=Azurée
+
+< PIN_FLYING_HIMEMOONLIGHT >
+name=Hime Voadora (Luar)
+desc=Entregue a jogadores que jogaram bastante de Hime (Luar). Sempre dançando sob o luar.
+artist=Azurée
+
+< PIN_FLYING_FERNETNOBLE >
+name=Fernet Voadora (Nobre)
+desc=Entregue a jogadores que jogaram bastante de Fernet (Noble). Este broche possui um coração nobre. Hmph!
+artist=Azurée

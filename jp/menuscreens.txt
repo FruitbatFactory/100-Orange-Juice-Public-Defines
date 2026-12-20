@@ -65,7 +65,7 @@ OK
 戻る
 
 < MAINMENU_CHANGEPROFILE >
-プロフィール変更
+CHANGE PROFILE
 
 < MENU_BUTTON_HOME >
 ホーム
@@ -413,7 +413,7 @@ EXIT
 世界中のスイーツが救われました！\n（とりあえず今のところは・・・）
 
 < PLAYMENU_EVENT_GAMESPLAYED >
-プレイしたゲーム数：%d
+プレイしたゲーム数：{}/{}
 
 < PLAYMENU_EVENT_BONUSITEMS >
 ボーナスアイテム：%d/%d
@@ -923,6 +923,7 @@ CO-Oモード\n①ボスの手下をダウンさせる\n②高い難易度でボ
 < PLAYMENU_EVENT_HALLOWEEN2021_COMPLETE >
 すてきな飾りつけが完成しました！\nイベントクリアなりましたが、アイテムをもっと集めて、ぜひショップでコスチュームと交換してみてください！
 
+
 < PLAYMENU_EVENT_CHAOS_INSTRUCTION_MAIN >
 カオスが解き放たれ、新ゲームモード「カオスモード」で遊べるようになりました！　イベント「フールズ・ギャンビット」開催中限定のモードです！
 
@@ -937,6 +938,7 @@ CO-Oモード\n①ボスの手下をダウンさせる\n②高い難易度でボ
 
 < PLAYMENU_EVENT_CHAOS_INSTRUCTION_04 >
 それでは、これまでのルールが通用しないカオスな世界をお楽しみください！
+
 
 < PLAYMENU_EVENT_PTS_INSTRUCTION_MAIN >
 目的地はすぐそこ！　アーネルたちより先にエリィたちを湖の祠まで連れていきましょう！
@@ -1159,6 +1161,24 @@ CO-Oモード\n①ボスの手下をダウンさせる\n②高い難易度でボ
 
 < PLAYMENU_EVENT_RESPLENDENTRIVALS_INSTRUCTION_COMPLETE >
 おめでとうございます、リンセの期待に応えて認めてもらうことができました！ 今後もイベントタスクを達成すると、各チャレンジをクリアするたびに追加のオレンジを獲得できます。
+
+< PLAYMENU_EVENT_PURESPANIC_INSTRUCTION_MAIN >
+厨房は大パニック！ 食材を用意して、料理長を助けましょう！
+
+< PLAYMENU_EVENT_PURESPANIC_INSTRUCTION_01 >
+イベントモードを有効にする事で、どのゲームモードでもイベントを進めることができます。
+
+< PLAYMENU_EVENT_PURESPANIC_INSTRUCTION_02 >
+イベント中は、新フィールドイベント「デザートタイム！」が追加されます。4チャプターごとに、全プレイヤーがランダムな食材カードを1枚獲得します。
+
+< PLAYMENU_EVENT_PURESPANIC_INSTRUCTION_03 >
+食材カードはトリガー条件を満たすことで、コストなしで使用できます！　使用すると、トリガー条件を満たした手札の食材カードをすべて消費し、その分効果が強化されます。
+
+< PLAYMENU_EVENT_PURESPANIC_INSTRUCTION_04 >
+他の助っ人たちと協力して、料理長にたくさんの食材を届け、お腹を空かせたお客様全員に満足してもらいましょう！　ご協力、よろしくお願いします！
+
+< PLAYMENU_EVENT_PURESPANIC_INSTRUCTION_COMPLETE >
+見事にぴゅあーずの危機を救いました！ がんばったご褒美に、休憩室の使用許可と美味しいスイーツを獲得しました。引き続きお手伝いして、イベント通貨を獲得することもできます。
 
 < PLAYMENU_EVENT_NEXT_GOAL >
 次の目標：
@@ -1538,5 +1558,77 @@ UIを表示
 
 < MENU_CHAOS_GM_SELECT_POWER >
 ゲームマスターのパワーを選択してください
+
+< MUSIC_ULTIMATE_WEAPON >
+Ultimate Weapon Girl
+
+< MUSIC_ULTIMATE_WEAPON_INSTRUMENTAL >
+Ultimate Weapon Girl (Instrumental)
+
+< MUSIC_ULTIMATE_WEAPON_SPECIAL >
+Ultimate Weapon Girl (Bonus Track)
+
+< MUSIC_PUDDING_POP >
+ぷでぃんぐぽっぷ
+
+< MUSIC_BAKER_BREAKER >
+スター・ベイカー・ブレイカー
+
+< EXPEDITE_TITLE_SCREEN>
+タイトル画面移行の高速化
+
+< TITLE_SCREEN_SETTINGS > 
+タイトル画面設定
+
+< TITLE_SCREEN_BG_MODE >
+モード
+
+< TITLE_SCREEN_BG_MODE_RANDOM >
+ランダム
+
+< TITLE_SCREEN_BG_MODE_SELECT >
+選択
+
+< TITLE_SCREEN_BG_MODE_DEGRADE >
+グラデーション
+
+< TITLE_SCREEN_BG_MODE_SELECTED >
+選択中
+
+< TITLE_SCREEN_BG_MODE_COLOR1 >
+カラー1
+
+< TITLE_SCREEN_BG_MODE_COLOR2 >
+カラー2
+
+< TITLE_SCREEN_BG_MODE_COLOR3 >
+カラー3
+
+< TITLE_SCREEN_BG_MODE_COLOR4 >
+カラー4
+
+< GAMEPLAY_UI >
+ゲームプレイUI
+
+< GAMEPLAY_UI_HAND_FORMAT >
+手札の形式
+
+< GAMEPLAY_UI_HAND_FAN >
+扇型
+
+< GAMEPLAY_UI_HAND_STRAIGHT >
+直線
+
+< GAMEPLAY_UI_HAND_VSHAPE >
+V字型
+
+< GAMEPLAY_UI_HAND_WAVE >
+波型
+
+< GAMEPLAY_UI_HAND_USHAPE >
+U字型
+
+< MUTE_ON_SPEEDUP >
+高速化中は音声をミュート（クラッシュの可能性を軽減）
 
 [EOF]

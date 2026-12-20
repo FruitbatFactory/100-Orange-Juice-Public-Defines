@@ -52,4 +52,7 @@
 < EVENTNAME_SUMMER2026 >
 絢爛なライバル
 
+< EVENTNAME_WINTER2026 >
+ぴゅあーず・パニック
+
 [EOF]

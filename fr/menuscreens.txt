@@ -413,7 +413,7 @@ Lorsque vous avez au moins 500 Chocolats, entreposez-les à une maison pour ne p
 Les sucreries du monde sont sauvées !\n(Pour le moment, en tout cas...)
 
 < PLAYMENU_EVENT_GAMESPLAYED >
-Nombre de parties : %d
+Nombre de parties : {}/{}
 
 < PLAYMENU_EVENT_BONUSITEMS >
 Objets bonus : %d/%d
@@ -1162,6 +1162,24 @@ Puisse votre talent s'aiguiser au fil des épreuves ! Montrez à Rinse de quel b
 < PLAYMENU_EVENT_RESPLENDENTRIVALS_INSTRUCTION_COMPLETE >
 Félicitations ! Vous avez dépassé les attentes de Rinse et gagnez son soutien ! Vous pouvez continuer à remplir les objectifs de l'événement pour obtenir plus d'Oranges.
 
+< PLAYMENU_EVENT_PURESPANIC_INSTRUCTION_MAIN >
+C'est la panique en cuisine ! Aidez Chef en lui apportant chaque ingrédient requis !
+
+< PLAYMENU_EVENT_PURESPANIC_INSTRUCTION_01 >
+Progressez dans l'événement depuis n'importe quel mode de jeu en activant le modifieur de l'événement.
+
+< PLAYMENU_EVENT_PURESPANIC_INSTRUCTION_02 >
+Le modifieur ajoute un nouvel Effet Global : L'Heure du Dessert ! Tous les 4 chapitres, les joueurs piochent une carte "Ingrédient".
+
+< PLAYMENU_EVENT_PURESPANIC_INSTRUCTION_03 >
+La carte peut être jouée gratuitement, mais seulement après avoir déclenché sa condition d'Activation ! Si vous avez plusieurs cartes "Ingrédient" activées, elles se jouent toutes au même moment.
+
+< PLAYMENU_EVENT_PURESPANIC_INSTRUCTION_04 >
+Apportez tous à Chef autant d'ingrédients que possible ! Le restaurant Pures a besoin de vous pour satisfaire la horde de clients affamés ! Toute aide est la bienvenue !
+
+< PLAYMENU_EVENT_PURESPANIC_INSTRUCTION_COMPLETE >
+Splendide ! En mettant vos maigres connaissances à l'œuvre, vous avez gagné votre place dans le salon des employés de Pures, avec des gâteaux en prime. Vous pouvez continuer à aider Pures pour gonfler vos gains.
+
 < PLAYMENU_EVENT_NEXT_GOAL >
 Nouvel objectif :
 
@@ -1540,5 +1558,77 @@ DIFFICULTÉ
 
 < MENU_CHAOS_GM_SELECT_POWER >
 Choisir un pouvoir de Maître de Jeu
+
+< MUSIC_ULTIMATE_WEAPON >
+Ultimate Weapon Girl
+
+< MUSIC_ULTIMATE_WEAPON_INSTRUMENTAL >
+Ultimate Weapon Girl (Instrumental)
+
+< MUSIC_ULTIMATE_WEAPON_SPECIAL >
+Ultimate Weapon Girl (Chanson Bonus)
+
+< MUSIC_PUDDING_POP >
+Pudding Pop
+
+< MUSIC_BAKER_BREAKER >
+Star Baker Breaker
+
+< EXPEDITE_TITLE_SCREEN>
+Ignorer l'écran-titre
+
+< TITLE_SCREEN_SETTINGS >
+Paramètres Écran-Titre
+
+< TITLE_SCREEN_BG_MODE >
+Mode
+
+< TITLE_SCREEN_BG_MODE_RANDOM >
+Aléatoire
+
+< TITLE_SCREEN_BG_MODE_SELECT >
+Sélection
+
+< TITLE_SCREEN_BG_MODE_DEGRADE >
+Dégradé
+
+< TITLE_SCREEN_BG_MODE_SELECTED >
+Sélectionné
+
+< TITLE_SCREEN_BG_MODE_COLOR1 >
+Couleur 1
+
+< TITLE_SCREEN_BG_MODE_COLOR2 >
+Couleur 2
+
+< TITLE_SCREEN_BG_MODE_COLOR3 >
+Couleur 3
+
+< TITLE_SCREEN_BG_MODE_COLOR4 >
+Couleur 4
+
+< GAMEPLAY_UI >
+Interface en Jeu
+
+< GAMEPLAY_UI_HAND_FORMAT >
+Disposition Cartes en Main
+
+< GAMEPLAY_UI_HAND_FAN >
+Éventail
+
+< GAMEPLAY_UI_HAND_STRAIGHT >
+Droit
+
+< GAMEPLAY_UI_HAND_VSHAPE >
+En V
+
+< GAMEPLAY_UI_HAND_WAVE >
+En vague
+
+< GAMEPLAY_UI_HAND_USHAPE >
+En U
+
+< MUTE_ON_SPEEDUP >
+Couper Son si Accélération (réduit les chances de crash)
 
 [EOF]

@@ -1,0 +1,328 @@
+// intro
+// (popomi)
+<0000> So, this is the famous “Pures”... Popo's impressed you knew about this place.
+// (kanata)
+<0001> Fu fu fu. Naturally. We know everything there is to know about this restaurant.
+// (haruka)
+<0002> Um, is it really that famous? This is just our regular hangout.
+// (poyo)
+<0003> It's got great food, served with a smile! And the waitresses are cute, too. It's an ideal place to savour our youth!
+// (chuu)
+<0004> It's just a shame about the prices. They've really gone up recently.
+// (popomi)
+<0005> Huh? Don't you know? This place recently got a huge following in the 100% Orange Juice underground circuit!
+// (poyo)
+<0006> Whoa, really? That's incredible!
+// (popomi)
+<0007> From what Popo's been told, some students started playing 100% OJ at the tables, and it became a huge trend. Now this place is a hub for up and coming rookies, and there's a game at every table!
+// (haruka)
+<0008> Students playing at the tables... um, wait. Could that maybe have been us?
+// (kanata)
+<0009> It seems our influence has exceeded my expectations by at least 20%.
+// (popomi)
+<0010> So it was you guys? Heh. Popo should have known. She's proud that her juniors are so passionate about spreading their love for the game!
+// (chuu)
+<0011> Uh, yeah, sure. Doesn't it look really busy in there...?
+// (popomi)
+<0012> Of course. Popo's thought about going in several times since she returned to playing, but she's never been able to get a seat.
+// (haruka)
+<0013> Oh dear... That doesn't sound good. I wonder if we'll be able to get seated.
+// (poyo)
+<0014> Let's just go in and check! 100% OJ Club, onwards!
+// (popomi)
+<0015> As Popo thought... there's not a single seat left.
+// (chuu)
+<0016> Gah! Poyo, you made us stand out too damn much! How the hell are we going to have a peaceful meal now?!
+// (poyo)
+<0017> Ahaha. Sorry, Chuu. But isn't this incredible? You can feel the excitement in the air! The thrill of victory! The tension of a hard fought battle!
+// (popomi)
+<0018> Popo has missed this kind of atmosphere.
+// (chuu)
+<0019> Drink it in, because it doesn't look like we're ordering any time soon.
+// (chris)
+<0020> Oh, Miss Oage and friends! You wanted a table for five? Sorry, but the wait time might be a little...
+// (poyo)
+<0021> Hi, Chris! You don't need to apologize. Business is booming, so that's a good thing, right?
+// (chris)
+<0022> Ahaha... I'm afraid it might be booming a little too much...
+// (haruka)
+<0023> Wow, I've never seen Chris frown on the shop floor before... Is there something wrong?
+// (chris)
+<0024> Around this time of year, Pures runs a seasonal menu full of delicious winter treats! I recommend them, and I always look forward to eating the leftovers after my shift!
+// (kanata)
+<0025> As I thought. There's been a sweet smell in the air since we walked in.
+// (chris)
+<0026> But the truth is, we can't keep up with this many customers. Chef's amazing, but there's only only one of him, so there's only so many orders he can prep...
+// (chuu)
+<0027> I see... And you still tried to give us the sales pitch on the seasonal treats anyway?
+// (chris)
+<0028> Ehehe. Can't blame a girl for trying!
+// (haruka)
+<0029> Gosh, I really wish there was some way we could help. Especially since it might be our fault in the first place...
+// (popomi)
+<0030> It's a shame, but Popo supposes we'll have to eat somewhere else. Popo was looking forward to bring some treats back for Mimoo to enjoy in the student council, too.
+// (chuu)
+<0031> Yeah. This place really is too busy for me... everyone's staring at us.
+// (kanata)
+<0032> I predict that's only because you were yelling a minute ago.
+// (chuu)
+<0033> Can it! Let's look somewhere else.
+// (chris)
+<0034> Ah, hold on! Since you're our valued regular customers... Wouldn't you girls like to make a deal?
+// (poyo)
+<0035> This is sounding kinda sketchy, but go on.
+// (chris)
+<0036> If you just want a private place to play, we've got a nice staff lounge we could let you use. And all you'd have to do is help out a little bit in the kitchen! Doesn't it sound great?
+// (popomi)
+<0037> It sounds like unpaid labor. And a health code violation. Not to mention... can anyone here actually cook?
+// (chris)
+<0038> It's not cooking. You'd just be prepping ingredients and combining them so Chef can add the final touches.
+// (chuu)
+<0039> It's still unpaid labor, though.
+// (chris)
+<0040> I never work for free, and I wouldn't ask you girls to, either! How about we comp your orders? You can sample our limited time seasonal menu while you play. All you can eat!
+// (kanata)
+<0041> That might work. It will take Sis fifty percent longer to eat through her wages than spend them.
+// (haruka)
+<0042> You're the opposite, Sis. You're like a sugar vacuum sometimes.
+// (popomi)
+<0043> Brrr... This feels like we're being offered a deal with the devil. But Popo did want to support this venue, since so many promising rookies are gathering here...
+// (poyo)
+<0044> An illicit part time job against school rules... Isn't that super exciting?! This kind of thing is like the essence of youth! I'm in!
+// (haruka)
+<0045> Actually, that's right. Shouldn't we get permission from school first...?
+// (kanata)
+<0046> Don't worry, Sis. I predict there's an 85% chance we'll be able to smooth-talk Ms. Kurie into it. She supports hard workers.
+// (poyo)
+<0047> We're just helping out a friend. We're not getting wages, right?
+// (popomi)
+<0048> You're just planning to eat the evidence, aren't you?
+// (chuu)
+<0049> If Poyo's in, she'll drag us in with her some way or another... So I guess I'm in too.
+// (haruka)
+<0050> Should we make it an official club activity, then?
+// (popomi)
+<0051> Popo will smooth it out with Mimoo if she asks later.
+// (kanata)
+<0052> To summarise... it seems we're taking the deal.
+// (chris)
+<0053> Mwee hee. I bet the Manager will give me a recruitment bonus, too. Let's get you some aprons, and you can start cooking!
+// (chuu)
+<0054> Chris... you're going to work us to the bone, aren't you?
+// (chris)
+<0055> I'm just letting you experience the world of employment a little bit early. As long as you get paid, everything's fine in the end, right?
+// (chuu)
+<0056> It's scary how you can look cute when saying stuff like that.
+// (chris)
+<0057> If you want to complain, just eat enough to make it worth your while. C'mon, chop chop! The world of customer service awaits!
+
+// intermission
+// (chuu)
+<0058> Phew... Finally break time. Restaurant work is no joke. I've got some time, so maybe I'll head to the usual spot.
+// (chuu)
+<0059> Ah, the river embankment. The sound of running water is so soothing... And it's always so quiet here, too.
+// (renko)
+<0060> Sure is.
+// (chuu)
+<0061> Renko?! What the heck are you doing laid out on the ground like a flapjack octopus?! I almost stepped on your damn face!
+// (renko)
+<0062> 'Sup, Chuu. I WAS trying to relax. Why are you walking around with your eyes closed?
+// (chuu)
+<0063> I've got lots to think about, okay?!
+// (renko)
+<0064> Sure. But y'know... when two girls like us lock eyes on a quiet river embankment, there's only one thing to do, right?
+// (chuu)
+<0065> Throw hands, right?
+// (renko)
+<0066> Right. So stop yelling, and speak with your fists!
+// (chuu)
+<0067> Fine, I'll accept your challenge!
+// (renko)
+<0068> Haaaah!
+// (chuu)
+<0069> Drop dead!
+// (renko)
+<0070> You first!
+// (chuu)
+<0071> Ora!!!
+// (chuu)
+<0072> Hell yeah! Ah... sorry.
+// (renko)
+<0073> Ouch... huff. Work off some stress?
+// (chuu)
+<0074> A little. But... you went down way too easily. Your fists felt way too light.
+// (renko)
+<0075> Guess I wasn't feeling it today.
+// (chuu)
+<0076> That was more than 'not feeling it.' Even my half-pint senior could have taken you down.
+// (renko)
+<0077> Tch... Quit underestimatin' me, alright? But seriously. You should have come to Wallop High with me. We'd have taken you in with open arms.
+// (chuu)
+<0078> I'm perfectly happy where I am. And... I know why you went down so easy. You've been skipping meals again, haven't you?!
+// (renko)
+<0079> Who knows?
+// (chuu)
+<0080> I won and you lost, so answer my question!
+// (renko)
+<0081> ...I've been skipping lunch from time to time.
+// (chuu)
+<0082> And?
+// (renko)
+<0083> ...Might've skipped breakfast, too.
+// (chuu)
+<0084> Idiot! You turn into some kind of weird diet fanatic or something?!
+// (renko)
+<0085> Been pretty busy. Eatin' must have slipped my mind.
+// (chuu)
+<0086> You think I'm gonna buy that? ...Fine. Here. Take some of mine.
+// (renko)
+<0087> You know I don't take handouts. A woman's got to have some pride.
+// (chuu)
+<0088> Pride, my foot! If you won't take food as a handout, then why don't you earn it?
+// (renko)
+<0089> Earn it?
+// (chuu)
+<0090> Me and my friends got suckered into helping at a restaurant for free food. I could put in a good word for you. They're hurting for staff right now.
+// (renko)
+<0091> Seriously... you're getting pretty nosy nowadays, Chuu.
+// (chuu)
+<0092> Can it. I'll warn you, though - if you take the job, you're walking into a real battlefield.
+// (renko)
+<0093> I might be a delinquent, but you know I ain't afraid of hard work. *growl*
+// (chuu)
+<0094> Maybe shut your stomach up before you say that. Here, have a bite of my lunch. You lost the fight, so that's your penalty.
+// (renko)
+<0095> ...tch. Fine. I changed my mind. You might be too nice for Wallop High.
+// (chuu)
+<0096> You got a complaint? My break's over, so I'm gonna get moving. Later.
+// (renko)
+<0097> Alright. ...Good seein' ya, Chuu.
+
+// ending
+// (chris)
+<0098> Nice job, everyone! Chef says he can take it from here.
+// (poyo)
+<0099> Whew! I can really feel the burn.
+// (chuu)
+<0100> That was rough... especially once you threw Haru and Popo onto the shop floor.
+// (chris)
+<0101> Sorry about that! The lunch rush ended up being even crazier than I thought.
+// (haruka)
+<0102> I heard a few people saying they'd stopped by after hearing that THE 'Marie Poppo' was here.
+// (popomi)
+<0103> Even after all this time... Popo's glad she still has a place in the community.
+// (chris)
+<0104> It sure worked out in our favour, though. People were willing to wait a lot longer if it meant getting some coaching on their game.
+// (chuu)
+<0105> Wait, so she was playing around instead of actually bussing tables?
+// (haruka)
+<0106> Um, well, she is a mascot after all.
+// (popomi)
+<0107> As a representative of the game, it's Popo's responsibility to nurture new talent... and warn them about the dangers of excessive dice rolling.
+// (chris)
+<0108> You know what they say. You have to put the right people in the right place.
+// (kanata)
+<0109> It would seem that flexibility is important, in life and in the game.
+// (poyo)
+<0110> Wow, that's profound. In that case, Chris is probably the most flexible out of all of us.
+// (chris)
+<0111> Ehee. What can I say? If there's an obstacle to my paycheck, I'll find a way around it no matter what.
+// (chuu)
+<0112> Ah... She might also be just as singleminded as you, Poyo.
+// (chris)
+<0113> Speaking of pay, you girls are free to use the staff lounge until closing time. Chef's set aside some treats for you as well.
+// (kanata)
+<0114> Sugar truly is the best reward.
+// (haruka)
+<0115> After experiencing how much work they are to make, I think we'll appreciate them even more.
+// (chris)
+<0116> I actually brought some out to get you started. Thanks for all your hard work today, girls! Dig in!
+// (chuu)
+<0117> Even after that tiring shift, Chris can still give service with a smile... She's tough.
+// (poyo)
+<0118> Mm! Being able to eat the fruits of your own labor after a hard day's work is an incredible feeling.
+// (haruka)
+<0119> Oh, I think I helped with this one... Oh? Popomi, what are you doing?
+// (popomi)
+<0120> Popo just sent a snap of our treats to Mimoo.
+// (chuu)
+<0121> It's a shame Mimomo couldn't get away from student council work.
+// (popomi)
+<0122> Oh, she replied right away. It's just a crying emoji.
+// (haruka)
+<0123> Let's all set aside something to take back to her. And for Ms. Kurie, too.
+// (poyo)
+<0124> Sure. Also, I hate to ask this, but who's going to sit out for the first game? There's five of us, so we can't all play.
+// (popomi)
+<0125> You four go ahead. Popo will stay out on the shop floor and oversee the rookies a little bit longer.
+// (chris)
+<0126> Letting your juniors have fun first is pretty admirable, if you ask me. The manager always insists we take our breaks before he does.
+// (kanata)
+<0127> As above, so below.
+// (poyo)
+<0128> Okay. We'll go ahead and take the first game.
+// (chris)
+<0129> Mind if I join you later? I can play a little.
+// (poyo)
+<0130> Oh! That'd be great!
+// (haruka)
+<0131> You'd be more than welcome.
+// (chuu)
+<0132> I have a feeling Chris might be a surprisingly formidable player.
+// (chris)
+<0133> Not so much. But I picked up some basics from watching people in the restaurant, so it'd be nice to try it out.
+// (popomi)
+<0134> Popo will watch your career with interest.
+// (poyo)
+<0135> Alright! Now that we've worked up a sweat, it's time to play hard!
+// (everyone)
+<0136> Right!
+// (none)
+<0137> Some time later...
+// (renko)
+<0138> They finally left, huh...
+// (chris)
+<0139> Oh, hey! You're the girl who's been looking through the window for the last few hours.
+// (renko)
+<0140> You saw that?
+// (chris)
+<0141> I was thinking maybe you were too nervous to come in by yourself.
+// (renko)
+<0142> ...Something like that. Would've been awkward to bust in while those girls were still chatting.
+// (chris)
+<0143> Well, you're here now, so can I take your order?
+// (renko)
+<0144> Actually, I heard from somebody that you were looking for help over the holiday season.
+// (chris)
+<0145> Oh, so you're the one Chuu mentioned? She sure has unique friends. Let's have a look at you. Hm... Hmmm....
+// (renko)
+<0146> I get it. I ain't really got the right look for customer service.
+// (chris)
+<0147> Hey, you mind sticking your arm out for a minute? Like this?
+// (renko)
+<0148> Sure, I guess.
+// (chris)
+<0149> *squeeze*
+// (renko)
+<0150> Whoa. Is this what you're into or somethin'?
+// (chris)
+<0151> Nice biceps! Yeah, I think we could use you.
+// (renko)
+<0152> ...really?
+// (chris)
+<0153> Sure! You can put those muscles to use and roll out some dough for us. It takes a lot of arm strength, so we could always use somebody strong.
+// (renko)
+<0154> Rolling out dough, huh... Seems easy enough. Guess I'm in.
+// (chris)
+<0155> Alright! Here's your apron. Head on to the back and we can have Chef teach you the basics.
+// (renko)
+<0156> I gotta wear this thing? It's way too frilly. It doesn't fit my image at all...
+// (chris)
+<0157> No apron, no job! In the industry, it's what we call PPE, and the Manager is very strict about it. Right, Manager?
+// (master)
+<0158> ......
+// (renko)
+<0159> Whoa... Just had a shiver run down my spine. Fine. I gotta respect that level of strength. I'll put it on.
+// (chris)
+<0160> Alright! Now you're in uniform, we can talk about wages...
+

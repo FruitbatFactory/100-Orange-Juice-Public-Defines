@@ -342,3 +342,68 @@ artist=Azurée
 name=空飛ぶポメラニアス
 desc=ポメラニアスをたくさん使った人に贈られるピンバッジ。\n良い子です。
 artist=Coffgirl
+
+< PIN_FLYING_BOURBON >
+name=空飛ぶバーボン
+desc=バーボンをたくさん使った人に贈られるピンバッジ。\nレジスタンスに参加しよう。
+artist=Azurée
+
+< PIN_FLYING_GRAIN >
+name=空飛ぶグレーン
+desc=グレーンをたくさん使った人に贈られるピンバッジ。\n彼の判断にはご注意を。
+artist=Azurée
+
+< PIN_FLYING_POYO >
+name=空飛ぶポヨ
+desc=ポヨをたくさん使った人に贈られるピンバッジ。\n今こそ輝く時。
+artist=Azurée
+
+< PIN_FLYING_CHUU >
+name=空飛ぶチュー
+desc=チューをたくさん使った人に贈られるピンバッジ。\nその楽しさを少しだけ教えてくれます。
+artist=Azurée
+
+< PIN_FLYING_HARUKA >
+name=空飛ぶハルカ
+desc=ハルカをたくさん使った人に贈られるピンバッジ。\nこのバッジがあなたを元気にしてくれる！
+artist=Azurée
+
+< PIN_FLYING_KANATA >
+name=空飛ぶカナタ
+desc=カナタをたくさん使った人に贈られるピンバッジ。\n彼女のハッタリ、見抜けますか？
+artist=Azurée
+
+< PIN_FLYING_POPOMI >
+name=空飛ぶポポミ
+desc=ポポミをたくさん使った人に贈られるピンバッジ。\nバッジになったので、ダイスは振りません。
+artist=Azurée
+
+< PIN_FLYING_MIMOMO >
+name=空飛ぶミモモ
+desc=ミモモをたくさん使った人に贈られるピンバッジ。\nこのバッジのミモモ、何か切り札があるようです。
+artist=Azurée
+
+< PIN_FLYING_KURIE >
+name=空飛ぶクリエ
+desc=クリエをたくさん使った人に贈られるピンバッジ。\n教師としての熱意と根気は人一倍。
+artist=Azurée
+
+< PIN_FLYING_RINSE >
+name=空飛ぶリンセ
+desc=リンセをたくさん使った人に贈られるピンバッジ。\n猛き令嬢のピンバッジ。
+artist=Azurée
+
+< PIN_FLYING_SUISHOU >
+name=空飛ぶスイショウ
+desc=スイショウをたくさん使った人に贈られるピンバッジ。\nこのピンバッジは反撃しないので、ご心配なく。
+artist=Azurée
+
+< PIN_FLYING_HIMEMOONLIGHT >
+name=空飛ぶ月夜のヒメ
+desc=月夜のヒメをたくさん使った人に贈られるピンバッジ。\nいつも月下で踊っている。
+artist=Azurée
+
+< PIN_FLYING_FERNETNOBLE >
+name=空飛ぶ社交界のフェルネット
+desc=社交界のフェルネットをたくさん使った人に贈られるピンバッジ。\n高潔な心を持つピンバッジ。ふんっ！
+artist=Azurée

@@ -355,7 +355,7 @@ flavor="Je vois très clair dans ton jeu." ―Kanata
 
 < CARD_HYPER_COOP_SUISHOU >
 name=Pose de Combat Yukimura
-descr=Effet passif : Prochaine fois que vous vous défendez face à une attaque, tous les dégâts que vous auriez subi sont renvoyés à l'adversaire (max. votre taux de PV actuel). L'effet disparaît en tombant KO.
+descr=Effet passif : Prochaine fois que vous vous défendez face à une attaque, tous les dégâts que vous auriez subi sont renvoyés à l'adversaire (max. votre taux de PV actuel). Vous tombez KO en échouant une esquive. L'effet disparaît en tombant KO.
 flavor="Aucune attaque ne traverse la Technique Yukimura." ―Suishou
 
 < CARD_BOSS_COOP_DOZE >

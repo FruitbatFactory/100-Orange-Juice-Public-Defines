@@ -5,7 +5,7 @@
 4=She is capable of creating any tools she requires and of flying through the air at an incredible speed.
 
 < LORE_QP >
-1=A human-Pomeranian hybrid girl who is always a ball of energy, QP is a silly and honest girl who gravitates toward excitement.
+1=A human-Pomeranian hybrid girl of 14 years who is always a ball of energy, QP is a silly and honest girl who gravitates toward excitement.
 2=Likes: Pudding\nDislikes: Bullies
 3=The dog girl loves pudding above anything else, and her excitement for pudding never fails to peak.
 4=She gets along well with rabbits.
@@ -435,3 +435,77 @@
 2=Likes: Black tea, decorum\nDislikes: Strong smells
 3=As a dog, Pomeranius has a keen nose. He dislikes strong odors, such as the smell of raw fish. Because of this, he has trouble dealing with Watty.
 4=Despite Pomeranius' fluffy appearance, he has a dandy, meticulous personality. Toward his master, Arnelle, he is ever the gentlemen, but his enemies will not know a moment of peace.
+
+< LORE_GRAIN >
+1=Grain is calm, collected, and a man of few words. Though strict, he is fair and impartial, and many people respect and admire him.
+2=Likes: Discipline\nDislikes: Chaos, debauchery
+3=Born into a military family, he was raised to become a soldier. During his time at the military academy, he seems to have had his doubts about the path he was following, and indulged in drinking and enjoying the nightlife. 
+4=Grain is serious by nature and possesses remarkable self-discipline — even when he was having fun, he did so seriously, following his own set of rules. One of his shortcomings is that he can only form relationships within a clear hierarchy. As a result, the free-spirited Bourbon who answers to no one was someone he simply could not understand.
+5=Upon turning twenty, Grain gave it all up and devoted himself fully to the life of a soldier. After the war, he left the military and helped Malt establish the Guild. Following the Guild's collapse, he was made to shoulder all responsibility in place of the missing Malt. He did not, however, regard this as an act of self-sacrifice, but simply as a natural part of dealing with the aftermath.
+
+< LORE_BOURBON >
+1=The very picture of a bold, freewheeling spirit, Bourbon lives life entirely on his own terms, and extends the same respect to the way other people choose to live — the more extreme their lifestyle, the more he tends to like them.
+2=Likes: Going wild, free spirits\nDislikes: Boredom, bureaucracy
+3=Not caring for hierarchy, Bourbon treats everyone as an equal. He loves getting together with people and raising hell with them. Bourbon's origins are unknown. He likes to familiar, slightly teasing nicknames for people. In contrast, when he addresses Guildmaster as "Mr. Guildmaster" or Grain as "Mr. Grain," he's clearly making fun of them. Although their personalities are opposites, he has a lot of respect for Grain.
+4=Just like Malt, Bourbon was one of the pioneers thrilled by the rapid advancement of aviation technology. Although people may know him as a "former member of the Guild", in reality he was one of the original Guild's founders before it became a national organization, yet was never a registered member. He worked alongside Malt until peace was established in the skies, but came into conflict with him over whether the Guild should become a national organization during its second formation, and ended up parting ways with the Guild. 
+5=Bourbon later formed what the Guild referred to as the Resistance, though it'd be more accurate to say that he had a way of making people gather around him, rather than deliberately trying to established any organization. As such, while he was the central figure of this group, there was no hierarchy or organization. 
+
+< LORE_POYO >
+1=Oage Poyo is a fox girl who is currently a first-year student at Shiny Sparkling Academy.
+2=Likes: Kitsune udon, taking it easy\nDislikes: Bitter vegetables
+3=As a natural moodmaker, Poyo tends to be the center of attention among the four girls. She's usually easygoing, but can get hyped up at a hair's trigger.
+4=Poyo's a very good player of games of chance, and her winning percentage in 100% Orange Juice is fairly high from just trusting her instincts. 
+5=Poyo's childhood friends with Chuu, Haruka and Kanata. She sometimes hides her favorite sweets inside her tail.
+
+< LORE_CHUU >
+1=Chuu is a first-year student at Shiny Sparkling Academy. She likes to dress in plain clothes.
+2=Likes: Ramen, group activities\nDislikes: Sports, violence
+3=Chuu dislikes attention so she tries to avoid standing out when she's with her friends, though she makes a fashion statement by wearing piercings on her ears. This may seem like a strange contrast, but a girl going through puberty can make strange choices.
+4=Chuu can get seriously scary when angry. To stay out of the spotlight, she avoids bold plays and as a result has a hard time winning in 100% Orange Juice.
+5=Chuu's full name is Chuu Haifun. When things get heated, her former delinquent self will come out. She used to be fighting buddies with Renko, but chose a different path.
+
+< LORE_HARUKA >
+1=Haruka is a first-year at Shiny Sparkling Academy. Her win rate isn't too high in 100% Orange Juice because she plays just to have fun rather than to win.
+2=Likes: Cooking, French fries, sports\nDislikes: Calorie info labels
+3=As the younger of the Kisaragi twins, Haruka has excellent communication skills and is able to get along with anyone. Since the other three in her friend group aren't too skilled at negotiating, she tends to take care of it.
+4=Haruka loves cute things so much that she tends to splurge on those and is frequently out of pocket money. She's also really into idols.
+
+< LORE_KANATA >
+1=A first-year student at Shiny Sparkling Academy, Kanata is the older of the Kisaragi Twins. Kanata often loses in 100% Orange Juice due to bad luck, but she plays pretty well. 
+2=Likes: Mystery solving, the sciences\nDislikes: Horror, sports
+3=Due to being a bit smarter than most kids around her, people call Kanata a genius. Although geniuses of her caliber are common, she leans into that image herself. 
+4=Kanata often bluffs and says things on a whim, but tends to be perceived positively due to her genius-like aura, which she takes advantage of to get out of most situations. She's also seriously not athletic, so the stereotype of an introverted genius is convenient for avoiding physical activity.
+
+< LORE_POPOMI >
+1=Mari Popomi is a third-year student at Shiny Sparkling Academy, and a member of its former 100% OJ club. She's the type of person to take any undertaking seriously.
+2=Likes: Training, cheese\nDislikes: Losing, slackers
+3=A massively enthusiastic player, Popomi was once selected at an official contest as the mascot of 100% Orange Juice, and as Marie Poppo she was considered the very symbol of the game itself.
+4=However, as a result of continuously rolling dice day and night, Popomi developed severe tendonitis on her wrist. Unable to roll dice any longer, she disappeared from the 100% Orange Juice community.
+5=When her juniors formed the 100% OJ club anew, Popomi warned them of the risks of the game, but Poyo eventually talked her into joining the club. She's an excellent 100% Orange Juice player, but due to her old arm injury, she can only display her full power for a short period of time.
+
+< LORE_MIMOMO >
+1=Majikawa Mimomo is a third-year student at Shiny Sparkling Academy. She's a school legend as their gyaru-style student council president. 
+2=Likes: Festival-like events, fashion\nDislikes: Work
+3=Mimomo likes to add a little extra sparkle to her youth, and wants everyone at the school to have a chill time. Thanks to the lenient school rules and regulations, the high fashion girl doesn't violate any of them.
+4=Mimomo and Popomi have known each other since their first year. Though their personalities are in stark contrast, they're close friends and work strangely well together.
+5=Supporting Popomi in her 100% Orange Juice pursuit, Mimomo knows a little about the game herself. When Popomi challenged Poyo to stop her from starting the 100% OJ club, Mimomo reluctantly teamed up with her — only to end up joining the club herself as well. Her natural talent is high in the game as well.
+
+< LORE_KURIE >
+1=Amatsukuri Kurie is the teacher in charge of Poyo's class at Shiny Sparkling Academy. Knowing what happened in Popomi's past, she encouraged Poyo to talk to her, hoping it'd end up pulling Popomi into playing 100% Orange Juice again. 
+2=Likes: Students, hard workers\nDislikes: The month of March
+3=Kurie will do her best to help youth who have strayed from the path to a bright future. As a 100% Orange Juice player herself, she happily accepted when asked to be the club's advisor.
+4=Kurie's a bit obsessed with stand-up collar type school uniforms, to the degree that she even wears one herself. The time of year when students graduate always makes her feel blue.
+
+< LORE_RINSE >
+1=Sudou Rinse is a third-year student at Resplendent Wind Private Academy, the daughter of its principal, and the captain of the school's highly acclaimed 100% OJ Club. She's a gentle-seeming, high class lady.
+2=Likes: Her childhood friends\nDislikes: Boring busywork
+3=While well mannered and always outwardly friendly, Rinse is very headstrong and follows her fancy with little regard for the consequences. She's very intelligent and good at games, and can appear intimidating to some people.
+4=Rinse has been close friends with Haruka and Kanata since childhood. The twins adore her like an older sister, which she absolutely loves. Though graceful and gentle by nature, she loses her composure when it comes to the twins.
+5=The three girls have been playing 100% Orange Juice together since they were little, and until the 100% OJ Clubs' encounter Rinse has always locked away her real skill level and played with them casually to please the twins.
+
+< LORE_SUISHOU >
+1=Yukimura Suishou is a third-year student at Resplendent Wind Private Academy who serves as Rinse's secretary, and vice-captain of the 100% OJ Club.
+2=Likes: Martial arts, challenges\nDislikes: Swimming
+3=She has some experience with 100% Orange Juice, having played it alongside Rinse. When the two girls team up, their deep understanding of each other leads to an outstanding performance.
+4=Though she constantly has to follow along on Rinse's random forays, Suishou sees it as a natural part of the job. She is the reason Rinse's whimsical nature doesn't create any visible issues at the school or the 100% OJ club.
+5=With a mostly unchanging expression, Suishou does not appear excitable, but is actually proficient in martial arts and can take care of any problems that appear without breaking a sweat. At 180cm, Suishou is quite tall, which makes her all the more intimidating as an opponent.

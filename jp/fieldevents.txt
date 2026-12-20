@@ -73,7 +73,7 @@ descr=全てのマスの3分の1をいアイスマスに変える。\n\n頻度�
 
 < FIELDEVENT_TREASURE >
 name=トレジャー
-descr=宝箱がランダムなマスに配置される。\nそのパネルに止まると箱が開く。\n\n頻度：毎チャプター
+descr=宝箱がランダムなマスに配置される。\nそのマスに止まると箱が開く。\n\n頻度：毎チャプター
 
 < FIELDEVENT_AMP >
 name=増幅
@@ -118,3 +118,12 @@ descr=現在のフィールドが別のランダムなフィールドに変化�
 < FIELDEVENT_CLASHOFCAKES >
 name=ケーキ
 descr=全てのプレイヤーが「ミオの偽ケーキ」カードを受け取る。\n\n頻度：6チャプター毎
+
+< FIELDEVENT_TRICKANDTREAT >
+name=トリック＆トリート
+descr=全てのプレイヤーがハロウィンのお菓子を受け取る。\n\n頻度：3チャプター毎
+
+< FIELDEVENT_INGREDIENTS >
+name=デザートタイム
+descr=すべてのプレイヤーが「おかしな食材」カードを受け取る。\n\n頻度：4チャプター毎
+All players will receive a "Funny Ingredient" card.\n\nFrequency: Every 4th chapter.

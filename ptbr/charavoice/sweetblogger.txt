@@ -6,7 +6,7 @@
 <005> Eu espero que isto ajude.
 <006> Vejamos.
 <007> Por que eu não faço isso?
-<008> eu me sinto um tanto travessa.
+<008> Eu me sinto um tanto travessa.
 <009> *Coloca uma carta sorrateiramente*...
 <010> Fufu, eu acabei de fazer algo ruim.
 <011> Isso até que é divertido.
@@ -81,7 +81,7 @@
 <080> Certo!
 <081> Hmm, que pena...
 <082> Eu não estou muito feliz com isso.
-<083> minha mesada...
+<083> Minha mesada...
 <084> Ãhn? Um buraco na minha carteira...?
 <085> Isso me pegou de surpresa.
 <086> Deve ser uma pegadinha de alguém.

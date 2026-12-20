@@ -119,7 +119,7 @@ descr=You may throw items two panels further. This can be purchased only once.
 
 < ITEM_MERCENARY >
 name=Mercenary
-descr=Summon a Mercenary on the field. It will attack any unit (excepted the summoner) when passing them on the field. If a unit is KO'd by the Mercenary, 50% of the Stars lost go to the player, and the rest to the Mercenary.
+descr=Summon a Mercenary on the field. It will attack any unit (except the summoner) when passing them on the field. If a unit is KO'd by the Mercenary, 50% of the Stars lost go to the player, and the rest to the Mercenary.
 
 < ITEM_PHILOSOPHERSTONE >
 name=Philosopher's Stone

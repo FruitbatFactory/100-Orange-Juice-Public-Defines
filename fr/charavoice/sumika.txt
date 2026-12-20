@@ -117,7 +117,7 @@
 <0116> Hé, Sumika a comme une envie de jouer avec.
 <0117> C'est à toi de jouer !
 <0118> Sumika croit en toi !
-<0119> Sumika aimrait échanger avec toi.
+<0119> Sumika aimerait prendre ta place.
 <0120> Tout dépend de toi !
 <0121> Ok !
 <0122> Bien !
@@ -142,19 +142,19 @@
 <0141> Suguri !? Tu peux y aller doucement, s'il te plaît !?
 <0142> Hein ? Tu n'as quand même pas perdu la main, Suguri ?
 <0143> Aah ! Tu pouvais y aller plus doucement !
-<0144> Suguri et Sumika font le duo le plus fort et le plus ancien !
+<0144> Suguri et Sumika font le duo le plus fort de tous les temps !
 <0145> Suguriii ! Tu peux remplacer Sumika, s'il te plaaaît ?
 <0146> Ouah ! C'est l'ancienne Suguri en personne !
 <0147> L'ancienne Suguri... Elle a le regard perçant...
 <0148> Sumika sent comme un brin de nostalgie.
-<0149> Personne ne peut battre Suguri à son maximum...
-<0150> Frangin ! On va se battre pour voir qui est le plus performant !
+<0149> Personne ne peut battre Suguri à son plein potentiel...
+<0150> Frangin ! On va voir qui est le plus performant entre toi et Sumika !
 <0151> Tu veux te battre avec Sumika ? Ok, on y va, frangin !
 <0152> C'est Sumika, la plus puissante !
 <0153> R-rien de pire que de perdre contre toi...
 <0154> Fais plus attention au corps de Navi !
 <0155> Ah ! C'est faux-papa !
-<0156> Ne t'approche pas !
+<0156> Ne t'approche pas d'un pouce !
 <0157> Tu es ridicule, faux-papa.
 <0158> Aaah ! C'est pas possible !
 <0159> Cette odeur... Te voilà, frangin !

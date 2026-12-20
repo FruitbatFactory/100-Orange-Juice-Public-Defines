@@ -441,7 +441,7 @@ flavor="오늘 점심은 푸딩이에요!" ―큐피
 
 < CARD_BOOST_SWEETDESTROYER >
 name=스위트 디스트로이어
-descr=다른 플레이어들의 패에서 "푸딩" 카드를 한 장씩 가져온다. 이번 턴에 카드를 한 장 더 쓸 수 있다. 3챕터 동안 뽑히는 모든 비 하이퍼 스위트 계열 카드가 데인저러스 푸딩 또는 나쁜 푸딩으로 영구히 변한다.
+descr=다른 플레이어들의 패에서 "푸딩" 카드를 한 장씩 가져온다. 이번 턴에 카드를 한 장 더 쓸 수 있다. 3챕터 동안 패에 들어오는 모든 비 하이퍼 스위트 계열 카드가 데인저러스 푸딩 또는 나쁜 푸딩으로 영구히 변한다.
 flavor="세상에 해를 입히는 스위트... 제가 전부 없애겠습니다!" ―스위트 브레이커
 
 < CARD_BOOST_BACKDOORTRADE >
@@ -861,7 +861,7 @@ flavor="날 쓰러뜨리긴 쉽지 않다는 걸 알게 될 거야." ―린세
 
 < CARD_HYPER_SUISHOU >
 name=유키무라류 자세
-descr=스톡 효과: 다음에 배틀에서 방어 중에 피해를 받게 될 때 그 피해를 취소하고 이를 유발했던 유닛에게 그만큼의 피해를 준다. 이 효과는 KO 시 사라진다.
+descr=스톡 효과: 다음에 배틀에서 방어 중에 피해를 받게 될 때 그 피해를 취소하고 이를 유발했던 유닛에게 그만큼의 피해를 준다. 회피에 실패하면 KO된다. 이 효과는 KO 시 사라진다.
 flavor="유키무라류의 의의는 모든 공격을 흘려내는 데 있지." ―스이쇼
 
 < CARD_HYPER_SUMMER2018_ATTACKER >
@@ -903,6 +903,50 @@ flavor="이제 너한테 돌아간다-!" ―아루
 name=미오의 잘못된 케이크
 descr=다음 효과 중에서 하나를 선택한다:\n- 먹어서 무작위 효과를 얻는다.\n- 대상에게 던져 피해 1을 준다. (지정할 대상이 없을 경우 먹는다.)\n이 카드를 내는 것을 방지하는 유닛 효과를 무시한다.
 flavor="이게 뭐야-! 더럽게 맛없어-!" ―토모모
+
+< CARD_WINTER2026_INGREDIENT >
+name=이상한 재료
+descr=내거나 패에서 강제로 버릴 수 없다.##(발동: {}): 지속 시간: X챕터.\n발동된 이상한 재료의 장수만큼 공격력, 방어력, 회피력을 얻는다. 발동된 모든 이상한 재료 카드를 버린다. 패에서 강제로 제거할 수 없다. 이 카드를 내지 못하게 막는 유닛 효과를 무시한다.
+flavor=
+
+< CARD_WINTER2026_INGREDIENT_TRIGGER_0 >
+야생 유닛 격퇴
+
+< CARD_WINTER2026_INGREDIENT_TRIGGER_1 >
+카드 내기{0}
+
+< CARD_WINTER2026_INGREDIENT_TRIGGER_2 >
+보너스 패널에 도착하기{0}
+
+< CARD_WINTER2026_INGREDIENT_TRIGGER_3 >
+드롭 패널에 도착하기{0}
+
+< CARD_WINTER2026_INGREDIENT_TRIGGER_4 >
+엔카운터 패널에 도착하기{0}
+
+< CARD_WINTER2026_INGREDIENT_TRIGGER_5 >
+드로우 패널에 도착하기{0}
+
+< CARD_WINTER2026_INGREDIENT_TRIGGER_6 >
+워프 패널에 도착하기{0}
+
+< CARD_WINTER2026_INGREDIENT_TRIGGER_7 >
+홈 패널에 도착하기{0}
+
+< CARD_WINTER2026_INGREDIENT_TRIGGER_8 >
+HP 회복하기{0}
+
+< CARD_WINTER2026_INGREDIENT_TRIGGER_9 >
+피해 입기{0}
+
+< CARD_WINTER2026_INGREDIENT_TRIGGER_10 >
+카드 버리기{0}
+
+< CARD_WINTER2026_INGREDIENT_TRIGGER_11 >
+부스트 또는 이벤트 카드 내기{0}
+
+< CARD_WINTER2026_INGREDIENT_TRIGGER_12 >
+배틀 또는 트랩 카드 내기{0}
 
 < CARD_CHAOS_ROOST >
 name=혼돈 횃대

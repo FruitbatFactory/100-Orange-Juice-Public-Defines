@@ -994,6 +994,10 @@ descr=Todas las unidades recibirán -9 DEF hasta la próxima vez que sean noquea
 name=¡Literalmente Estoy en Llamas!
 descr=Por cada efecto guardado de este mismo tipo, esta unidad recibe -1 DEF.
 
+< CARD_EFFECT_WINTER2026_INGREDIENT >
+name=El Especial Navideño de Pures
+descr=Por cada efecto guardado de este mismo tipo, esta unidad recibirá +1 ATK, DEF y EVD.
+
 < CARD_EFFECT_CHAOS_GM_HYPERMODE >
 name=¡Modo Hiper!
 descr=Vacía todas las manos, rellena el mazo, y transforma todas las cartas en Cartas Especiales aleatorias. Todas las unidades toman 3 cartas.

@@ -52,4 +52,7 @@
 < EVENTNAME_SUMMER2026 >
 현란풍 라이벌즈
 
+< EVENTNAME_WINTER2026 >
+퓨어즈 패닉
+
 [EOF]

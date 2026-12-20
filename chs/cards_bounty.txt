@@ -44,7 +44,7 @@ descr=绒绒在受到伤害时，额外受到1点伤害。
 
 < CARD_BOUNTY_TERRAWYRMER_HUNT >
 name=潜地蛟
-descr=一次受到3点及以上伤害时，潜地蛟ATK、DEF+1，EVD-1，直到战斗结束。\n此效果可叠加。
+descr=一次受到至少3点伤害时，潜地蛟ATK、DEF+1，EVD-1，直到战斗结束。\n此效果可叠加。
 
 < CARD_BOUNTY_RUFFSHROOM_HUNT >
 name=杏鲍狗

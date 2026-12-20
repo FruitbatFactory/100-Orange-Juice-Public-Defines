@@ -5,7 +5,7 @@
 4=Ela é capaz de criar quaisquer ferramentas que ela precise e de voar pelos céus em velocidades incríveis.
 
 < LORE_QP >
-1=Uma garota híbrida de Humana e Pomeriana que está sempre cheia de energia, QP é uma garota brincalhona e honesta que costuma ficar empolgada.
+1=Uma garota híbrida de Humana e Pomeriana de 14 anos que está sempre cheia de energia, QP é uma garota brincalhona e honesta que costuma ficar empolgada.
 2=Gosta: Pudim\nOdeia: Bullies
 3=A garota cachorro adora pudim acima de tudo, e sua empolgação por pudim nunca falha em atingir limites.
 4=Ela se dá bem com coelhos.
@@ -436,3 +436,77 @@
 2=Gosta: Chá preto, decoro\nOdeia: Cheiros fortes
 3=Por ser um cachorro, Pomeranius tem um olfato apurado. Por isso, ele detesta cheiros fortes, como o de peixe cru. Devido a isso, ele tem dificuldades em lidar com Watty.
 4=Apenas da aparência fofucha de Pomeranius, ele tem uma personalidade elegante e meticulosa. Com sua mestra, Arnelle, ele é sempre um cavalheiro, mas seus inimigos não conhecerão um momento de paz.
+
+< LORE_GRAIN >
+1=Grain é calmo, sereno e um homem de poucas palavras. Embora rigoroso, é justo e imparcial, e muitas pessoas o respeitam e o admiram.
+2=Gosta: Disciplina\nOdeia: Caos, deboche
+3=Nascido em uma família de militares, ele foi criado para se tornar um soldado. Durante o período na academia militar, parece ter nutrido dúvidas sobre o caminho que seguia, entregando-se à bebida e à vida noturna.
+4=Grain é naturalmente sério e possui uma autodisciplina notável — mesmo quando se divertia, fazia-o com seriedade, seguindo suas próprias regras. Uma de suas limitações é que ele só consegue estabelecer relacionamentos dentro de uma hierarquia clara. Por isso, Bourbon — um homem de espírito livre que não respondia a ninguém — era alguém que ele simplesmente não conseguia compreender.
+5=Ao completar vinte anos, Grain deixou tudo para trás e dedicou-se inteiramente à vida de soldado. Após a guerra, ele deixou o serviço militar e ajudou Malt a fundar a Guilda. Com o colapso da Guilda, coube a ele assumir toda a responsabilidade no lugar de Malt, que havia desaparecido. No entanto, ele não via isso como um ato de autossacrifício, mas simplesmente como uma parte natural de lidar com os resultados.
+
+< LORE_BOURBON >
+1=A personificação de um espírito ousado e livre, Bourbon vive a vida inteiramente a seu próprio modo e estende o mesmo respeito à maneira como os outros escolhem viver — quanto mais extremo o estilo de vida deles, mais ele tende a gostar deles.
+2=Gosta: Se soltar por aí, espíritos livres\nOdeia: Tédio, burocracia
+3=Sem se importar com hierarquia, Bourbon trata todos como iguais. Ele adora reunir o pessoal e causar o caos. As origens de Bourbon são desconhecidas. Ele gosta de usar apelidos íntimos e levemente provocadores para as pessoas; quando, por outro lado, quando chama o Mestre da Guilda de "Sr. Mestre da Guilda" ou Grain de "Sr. Grain", ele está claramente zombando deles. Apesar de terem personalidades opostas, ele respeita muito Grain.
+4=Assim como Malt, Bourbon foi um dos pioneiros entusiasmados com o rápido avanço da tecnologia da aviação. Embora seja conhecido como um "ex-membro da Guilda", na verdade ele foi um dos fundadores originais da organização, antes mesmo de ela se tornar uma entidade de âmbito nacional, mas nunca foi um membro registrado. Ele trabalhou ao lado de Malt até que a paz fosse estabelecida nos céus, mas entrou em conflito com ele sobre a transformação da Guilda em uma organização nacional durante a sua segunda fase de formação, acabando por se desligar dela. 
+5=Mais tarde, Bourbon formou o que a Guilda chamava de Resistência; embora fosse mais preciso dizer que ele tinha o dom de atrair pessoas ao seu redor, em vez de tentar estabelecer deliberadamente uma organização. Assim, embora ele fosse a figura central desse grupo, não havia hierarquia nem organização.
+
+< LORE_POYO >
+1=Oage Poyo é uma garota-raposa que atualmente é aluna do primeiro ano na Academia Brilhante e Cintilante.
+2=Gosta: Kitsune udon, pegar leve\nOdeia: Vegetais amargos
+3=Por natureza, Poyo é quem anima o ambiente e costuma ser o centro das atenções entre as quatro garotas. Ela geralmente leva as coisas com calma, mas pode ficar superanimada com qualquer estímulo, por menor que seja.
+4=Poyo é muito boa em jogos de azar, e sua taxa de vitória em 100% Orange Juice é bastante alta apenas por confiar em seus instintos. 
+5=Poyo é amiga de infância de Chuu, Haruka e Kanata. Às vezes, ela esconde seus doces favoritos dentro de sua cauda.
+
+< LORE_CHUU >
+1=Chuu é uma aluna do primeiro ano da Academia Brilhante e Cintilante. Ela gosta de se vestir com roupas simples.
+2=Gosta: Ramen, atividades em grupo\nOdeia: Esportes, violência
+3=Como não gosta de chamar a atenção, Chuu tenta manter um perfil discreto quando está com as amigas, embora marque seu estilo com piercings nas orelhas. Isso pode parecer um contraste estranho, mas, afinal, ela está na puberdade.
+4=A Chuu pode ficar realmente assustadora quando está brava. Para manter um perfil discreto, ela evita jogadas ousadas e, como resultado, tem dificuldade para vencer em 100% Orange Juice.
+5=O nome completo dela é Chuu Haifun. Quando está furiosa e desesperada, a antiga faceta delinquente de Chuu vem à tona. Ela costumava lutar ao lado de Renko, mas escolheu um caminho diferente.
+
+< LORE_HARUKA >
+1=Haruka é uma aluna do primeiro ano na Academia Brilhante e Cintilante. Sua taxa de vitória em 100% Orange Juice não é muito alta, pois ela joga apenas para se divertir, e não para vencer.
+2=Gosta: Cozinhar, Batatas fritas\nOdeia: Rótulos com informações sobre calorias
+3=Como a mais nova das gêmeas Kisaragi, Haruka possui excelentes habilidades de comunicação e consegue se dar bem com qualquer pessoa. Como as outras três integrantes do seu grupo de amigas não têm muita habilidade para negociar, ela costuma cuidar disso.
+4=Haruka adora tanto coisas fofas que tende a gastar muito com elas e frequentemente fica sem dinheiro no bolso. Ela também gosta muito de ídolos.
+
+< LORE_KANATA >
+1=Aluna do primeiro ano na Academia Brilhante e Cintilante, Kanata é a mais velha das gêmeas Kisaragi. Kanata frequentemente perde em 100% Orange Juice por falta de sorte, mas joga muito bem. 
+2=Gosta: Solucionar mistérios, as ciências\nOdeia: Terror, esportes
+3=Por ser um pouco mais inteligente do que a maioria das crianças ao seu redor, Kanata é chamada de gênia, embora gênios do seu calibre sejam comuns. Como resultado, ela própria acaba adotando essa imagem. 
+4=Kanata frequentemente blefa e diz coisas por impulso, mas costuma ser vista de forma positiva graças à sua aura de gênia, algo que ela aproveita para sair de quase qualquer situação. Além disso, ela não é nem um pouco atlética, então a imagem de gênia introvertida acaba sendo conveniente.
+
+< LORE_POPOMI >
+1=Mari Popomi é aluna do terceiro ano da Academia Brilhante e Cintilante e membro do antigo Clube 100% OJ. Ela é o tipo de pessoa que leva qualquer empreitada a sério.
+2=Gosta: Treinar, queijo\nOdeia: Perder, pessoas que fazem corpo mole
+3=Uma jogadora extremamente entusiasmada, Popomi já havia sido escolhida em um concurso oficial como a mascote de 100% Orange Juice e, como Marie Poppo, era considerada o verdadeiro símbolo do próprio jogo.
+4=No entanto, como resultado de lançar dados continuamente, dia e noite, Popomi desenvolveu uma tendinite grave no punho. Incapaz de continuar lançando dados, ela desapareceu da comunidade de 100% Orange Juice.
+5=Quando os membros mais novos recriaram o clube de 100% OJ, Popomi os alertou sobre os riscos do jogo, mas acabou sendo convencida por Poyo a entrar para o clube. Ela é uma excelente jogadora de 100% Orange Juice, mas, devido a sua antiga lesão no braço, só consegue demonstrar todo o seu potencial por um curto período de tempo.
+
+< LORE_MIMOMO >
+1=Majikawa Mimomo é uma aluna do terceiro ano da Academia Brilhante e Cintilante. Ela é uma lenda na escola como a presidente do conselho estudantil adepta do estilo gyaru. 
+2=Gosta: Eventos estilo festival, moda\nOdeia: Trabalhar
+3=Mimomo gosta de dar um toque de brilho à sua juventude e quer que todos na escola aproveitem momentos de descontração. Graças às regras e restrições escolares flexíveis, a garota ligada em alta moda não infringe nenhuma delas.
+4=Mimomo e Popomi se conhecem desde o primeiro ano. Embora suas personalidades sejam totalmente opostas, elas são grandes amigas e trabalham juntas de uma forma surpreendentemente boa.
+5=Ao apoiar Popomi em sua empreitada no 100% Orange Juice, a própria Mimomo demonstra conhecer um pouco sobre o jogo. Quando Popomi desafiou Poyo a impedi-la de fundar o clube de 100% Orange Juice, Mimomo juntou-se a ela com relutância — e foi acabou por ingressar no clube também. Ela possui uma habilidade natural elevada.
+
+< LORE_KURIE >
+1=Amatsukuri Kurie é a professora responsável pela turma de Poyo na Academia Brilhante e Cintilante. Sabendo o que aconteceu no passado de Popomi, ela incentivou Poyo a conversar com ela, na esperança de que isso acabasse levando Popomi a jogar 100% Orange Juice novamente. 
+2=Gosta: Estudantes, pessoas esforçadas\nOdeia: O mês de Março
+3=Kurie fará o possível para ajudar jovens que se desviaram do caminho para um futuro brilhante. Como também é uma jogadora de 100% Orange Juice, ela aceitou com alegria o convite para ser a orientadora do clube.
+4=Kurie é um tanto obcecada por uniformes escolares com gola alta rígida, a ponto de ela mesma usar um. A época de formatura dos alunos sempre a deixa melancólica.
+
+< LORE_RINSE >
+1=Sudou Rinse é uma aluna do terceiro ano da Academia Particular Vento Resplandecente, filha do diretor e capitã do aclamado Clube 100% OJ da escola. Ela é uma jovem de classe e aparência gentil.
+2=Gosta: Suas amigas de infância\nOdeia: Tarefas burocráticas e monótonas
+3=Embora seja educada e sempre demonstre simpatia, Rinse é muito obstinada e segue seus próprios impulsos, pouco se importando com as consequências. Ela é muito inteligente, tem talento para jogos e pode parecer intimidadora para algumas pessoas.
+4=Rinse é amiga próxima de Haruka e Kanata desde a infância. As gêmeas a adoram como a uma irmã mais velha, algo que ela adora profundamente. Embora seja graciosa e gentil por natureza, ela perde a compostura quando se trata das gêmeas.
+5=As três garotas jogam 100% Orange Juice juntas desde pequenas e, até o encontro dos clubes de OJ, Rinse sempre ocultou seu verdadeiro nível de habilidade, jogando de forma casual para agradar às gêmeas.
+
+< LORE_SUISHOU >
+1=Yukimura Suishou é uma aluna do terceiro ano da Academia Particular Vento Resplandecente que atua como secretária de Rinse e vice-capitã do Clube 100% OJ.
+2=Gosta: Artes marciais, desafios\nOdeia: Natação
+3=Ela tem certa experiência com 100% Orange Juice, tendo jogado ao lado de Rinse. Quando as duas formam uma dupla, a profunda compreensão mútua que possuem resulta em um desempenho excepcional.
+4=Embora precise acompanhar constantemente as incursões imprevisíveis de Rinse, Suishou encara isso como uma parte natural do trabalho. É graças a ela que a natureza excêntrica de Rinse não causa problemas visíveis na escola ou no Clube 100% OJ.
+5=Com uma expressão que pouco muda, Suishou não aparenta ser alguém que se empolga facilmente; no entanto, ela é, na verdade, habilidosa em artes marciais e capaz de resolver qualquer problema que surja sem o menor esforço. Com 1,80 m de altura, Suishou é bastante alta, o que a torna uma oponente ainda mais intimidadora.

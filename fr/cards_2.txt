@@ -861,7 +861,7 @@ flavor="On ne me vainc pas aussi facilement." ―Rinse
 
 < CARD_HYPER_SUISHOU >
 name=Pose de Combat Yukimura
-descr=Effet passif : Prochaine fois que vous vous défendez face à une attaque, tous les dégâts que vous auriez subi sont renvoyés à l'adversaire. L'effet disparaît en tombant KO.
+descr=Effet passif : Prochaine fois que vous vous défendez face à une attaque, tous les dégâts que vous auriez subi sont renvoyés à l'adversaire. Si vous échouez une esquive, vous tombez KO immédiatement. L'effet disparaît en tombant KO.
 flavor="Aucune attaque ne traverse la Technique Yukimura." ―Suishou
 
 
@@ -904,6 +904,49 @@ flavor="B-boule interceptée ! P-p-parée à renvoyer !" ―Aru
 name="Gâteau" de Mio
 descr=Vous avez le choix entre :\n• Le manger et obtenir un effet au hasard.\n• Le jeter sur un ennemi et lui infliger 1 dégât.\nPeut être utilisé par n'importe quel personnage, indépendamment de leurs restrictions.
 flavor="M-mais ?! C'est dégoûtant !" ―Tomomo
+
+< CARD_WINTER2026_INGREDIENT >
+name=Drôle d'Ingrédient
+descr=Ne peut être ni jouée, ni enlevée de votre main.##(Activation : {}): Durée de l'Effet : X chapitres\nGagnez +X ATK, DEF, et EVD. (X = nombre de cartes "Drôle d'Ingrédient" Activées en main). Défaussez toutes les cartes "Drôle d'Ingrédient" Activées.\nNe peut pas être enlevée de votre main.\nPeut être jouée par n'importe quel personnage, indépendamment de leurs restrictions.
+
+< CARD_WINTER2026_INGREDIENT_TRIGGER_0 >
+Vaincre un ennemi sauvage
+
+< CARD_WINTER2026_INGREDIENT_TRIGGER_1 >
+Jouer des cartes{0}
+
+< CARD_WINTER2026_INGREDIENT_TRIGGER_2 >
+Activer des cases Bonus{0}
+
+< CARD_WINTER2026_INGREDIENT_TRIGGER_3 >
+Activer des cases Malus{0}
+
+< CARD_WINTER2026_INGREDIENT_TRIGGER_4 >
+Activer des cases Ennemi{0}
+
+< CARD_WINTER2026_INGREDIENT_TRIGGER_5 >
+Activer des cases Pioche{0}
+
+< CARD_WINTER2026_INGREDIENT_TRIGGER_6 >
+Activer des cases Portail{0}
+
+< CARD_WINTER2026_INGREDIENT_TRIGGER_7 >
+Activer des cases Maison{0}
+
+< CARD_WINTER2026_INGREDIENT_TRIGGER_8 >
+Soigner des PV{0}
+
+< CARD_WINTER2026_INGREDIENT_TRIGGER_9 >
+Prendre des dégâts{0}
+
+< CARD_WINTER2026_INGREDIENT_TRIGGER_10 >
+Défausser des cartes{0}
+
+< CARD_WINTER2026_INGREDIENT_TRIGGER_11 >
+Jouer des cartes Boost ou Événement{0}
+
+< CARD_WINTER2026_INGREDIENT_TRIGGER_12 >
+Jouer des cartes Combat ou Piège{0}
 
 < CARD_CHAOS_ROOST >
 name=Ponte Chaotique

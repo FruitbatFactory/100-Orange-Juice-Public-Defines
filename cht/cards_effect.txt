@@ -825,6 +825,10 @@ descr=下次受到傷害時，獲得你等級數的STAR。此效果無法疊加�
 name=勇猛千金
 descr=下次受到戰鬥傷害時，每點受到的傷害（超過9時按9計算）使你獲得你等級×2的STAR。若你在該場戰鬥的戰鬥卡花費大於等於此效果獲得的STAR，戰鬥結束時恢復所有HP。\n倒下時效果結束。
 
+< CARD_EFFECT_WINTER2026_INGREDIENT >
+name=「純潔」的聖誕節特別菜單
+descr=每層儲備使ATK、DEF和EVD+1。
+
 < CARD_EFFECT_CHAOS_GM_TRAPCARD >
 name=陷阱卡
 descr=將1張隨機的陷阱卡放置在隨機的格子上。

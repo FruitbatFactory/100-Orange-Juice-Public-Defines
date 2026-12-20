@@ -118,3 +118,11 @@ descr=Remplace le plateau actuel par un autre.\n\nFréquence : Tous les 6 chapit
 < FIELDEVENT_CLASHOFCAKES >
 name=Gâteaux
 descr=Tous les joueurs piochent une carte '"Gâteau' de Mio".\n\nFréquence : Tous les 6 chapitres.
+
+< FIELDEVENT_TRICKANDTREAT >
+name=Sucre & Malice
+descr=Tous les joueurs obtiennent un bonbon d'Halloween.\n\nFréquence : Tous les 3 chapitres.
+
+< FIELDEVENT_INGREDIENTS >
+name=L'Heure du Dessert
+descr=Tous les joueurs piochent une carte '"Drôle d'Ingrédient".\n\nFréquence : Tous les 4 chapitres.

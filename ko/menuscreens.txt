@@ -422,7 +422,7 @@ CPU 대상 이벤트 넘기기
 세상의 스위트를 지켜냈다!\n(적어도 지금은...)
 
 < PLAYMENU_EVENT_GAMESPLAYED >
-플레이한 게임 판 수: %d
+플레이한 게임 판 수: {}/{}
 
 < PLAYMENU_EVENT_BONUSITEMS >
 보너스 아이템: %d/%d
@@ -1161,6 +1161,24 @@ KO 시 팀 소지 스타의 1/8을 잃습니다. 유닛은 아무 플레이어�
 < PLAYMENU_EVENT_RESPLENDENTRIVALS_INSTRUCTION_COMPLETE >
 축하합니다! 린세의 기대에 부응해 인정을 받았습니다! 이벤트 임무를 계속 클리어해 오렌지를 더 획득할 수 있습니다.
 
+< PLAYMENU_EVENT_PURESPANIC_INSTRUCTION_MAIN >
+주방이 큰일이에요! 주방장님에게 재료를 공급해주세요!
+
+< PLAYMENU_EVENT_PURESPANIC_INSTRUCTION_01 >
+이벤트 모드를 활성화한 상태에서 아무 게임 모드를 플레이하여 이벤트 진행을 할 수 있습니다.
+
+< PLAYMENU_EVENT_PURESPANIC_INSTRUCTION_02 >
+이벤트에는 모든 판에 신규 이벤트 - 간식시간을 추가합니다! 매 4챕터마다 모든 플레이어가 무작위 재료 카드를 받습니다.
+
+< PLAYMENU_EVENT_PURESPANIC_INSTRUCTION_03 >
+카드는 공짜로 낼 수 있지만 발동 조건을 충족해야 합니다! 한 장을 내면 발동한 재료 카드를 모두 소모해 추가 위력이 발생합니다.
+
+< PLAYMENU_EVENT_PURESPANIC_INSTRUCTION_04 >
+다른 주방 보조들과 함께 재료 공급을 진행해 퓨어즈가 배고픈 손님들의 폭풍을 버틸 수 있게 도와주세요! 기여가 절실하답니다!
+
+< PLAYMENU_EVENT_PURESPANIC_INSTRUCTION_COMPLETE >
+드디어 해냈습니다! 비숙련 노동력의 공급을 통해 퓨어즈 직원 휴게실에서 맛있는 간식과 함께 게임 실력을 갈고닦을 기회를 쟁취했습니다. 퓨어즈의 일을 계속 도우며 시즌 화폐를 더 모을 수도 있습니다.
+
 < PLAYMENU_EVENT_BOUNTYHUNTERS_FAME > 
 명성: %d
 
@@ -1519,5 +1537,59 @@ UI 표시
 
 < MENU_CHAOS_GM_SELECT_POWER >
 게임 마스터 능력을 선택하세요
+
+< TITLE_SCREEN_SETTINGS > 
+타이틀 화면 설정
+
+< TITLE_SCREEN_BG_MODE >
+모드
+
+< TITLE_SCREEN_BG_MODE_RANDOM >
+무작위
+
+< TITLE_SCREEN_BG_MODE_SELECT >
+선택
+
+< TITLE_SCREEN_BG_MODE_DEGRADE >
+열화
+
+< TITLE_SCREEN_BG_MODE_SELECTED >
+선택
+
+< TITLE_SCREEN_BG_MODE_COLOR1 >
+색상 1
+
+< TITLE_SCREEN_BG_MODE_COLOR2 >
+색상 2
+
+< TITLE_SCREEN_BG_MODE_COLOR3 >
+색상 3
+
+< TITLE_SCREEN_BG_MODE_COLOR4 >
+색상 4
+
+< GAMEPLAY_UI >
+게임플레이 UI
+
+< GAMEPLAY_UI_HAND_FORMAT >
+패 나열법
+
+< GAMEPLAY_UI_HAND_FAN >
+부채꼴
+
+< GAMEPLAY_UI_HAND_STRAIGHT >
+일직선
+
+< GAMEPLAY_UI_HAND_VSHAPE >
+V자형
+
+< GAMEPLAY_UI_HAND_WAVE >
+물결
+
+< GAMEPLAY_UI_HAND_USHAPE >
+U자형
+
+< MUTE_ON_SPEEDUP >
+가속 중 음소거 (튕길 가능성 저하)
 
 [EOF]

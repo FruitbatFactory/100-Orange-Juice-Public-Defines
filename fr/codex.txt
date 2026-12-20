@@ -5,7 +5,7 @@
 4=Elle est capable de créer n'importe quel outil pour parvenir à ses fins, et peut voler haut dans les cieux à très grande vitesse.
 
 < LORE_QP >
-1=Mi-humaine mi-spitz nain, toujours pleine d'énergie, QP est une fille niaise mais honnête qui cherche toujours de quoi s'amuser.
+1=Mi-humaine mi-spitz nain, toujours pleine d'énergie, QP est une fille niaise mais honnête de 14 ans, toujours à la recherche de l'amusement.
 2=Aime : Le pudding\nN'aime pas : Les voyous
 3=Elle aime le pudding plus que tout au monde, et son envie de pudding est éternellement insatiable.
 4=Elle s'entend très bien avec les lapins.
@@ -435,3 +435,77 @@
 2=Aime : Le thé noir, la bienséance\nN'aime pas : Les odeurs trop prononcées
 3=Même pour un chien, Poméranius possède un odorat hors-norme. De ce fait, il supporte difficilement certaines odeurs, telles que celle du poisson cru. Il a du mal à sociabiliser avec Watti pour cette raison.
 4=Malgré son apparence de boule de poil, il ne jure que par prestance et délicatesse, qui atteignent leur paroxysme auprès de sa maîtresse Arnelle. Face à ses ennemis, cependant, il devient subitement féroce.
+
+< LORE_GRAIN >
+1= Jorge est par nature calme, réfléchi, et peu bavard. Il est rigide, mais s'efforce à être juste et impartial. Il est respecté et admiré par beaucoup.
+2=Aime : La discipline\nN'aime pas : Le chaos, la débauche
+3=Il est né dans une famille de militaires, et a été éduqué pour devenir soldat. Alors encore à l'académie militaire, il commença à se questionner sur le chemin qu'on lui a tracé, et pris goût à l'alcool et à la vie nocturne.
+4=Jorge est professionnel et discipliné — même dans ses moments de divertissement, il veille toujours à s'en tenir aux règles qu'il s'impose. Il n'arrive d'ailleurs à tisser des relations que dans un cadre hiérarchique. C'est pour cette raison qu'il n'a jamais pu comprendre Bourbon, dont la vision du monde est bien plus horizontale.
+5=À son vingtième anniversaire, Jorge s'est engagé en tant que soldat et y a donné de toute sa personne. Il quitta l'armée plus tard, après la fin de la guerre, et contribua à fonder la Guilde aux côtés de Malt. Lorsque la Guilde s'est effondrée, il choisit d'endosser toute responsabilité à la place de Malt - non pas en guise de sacrifice, mais simplement en accord avec ses valeurs.
+
+< LORE_BOURBON >
+1=Bourbon est un homme sans dieu ni maître. Il s'affranchit des règles, tente d'inciter quiconque à forger son propre chemin, et admire les parcours d'autrui. Selon lui, rien de plus grisant qu'une vie complètement débridée.
+2=Aime : Le goût de la liberté\nN'aime pas : La bureaucratie, s'ennuyer
+3=Ses origines sont méconnues. Ne répondant pas à la hiérarchie, il prête la même valeur à chaque individu. Sa façon de sociabiliser implique souvent du grabuge à la fin. Il aime bien taquiner les gens en leur donnant des sobriquets : lorsqu'il appelle Malt ou Jorge "maître", "monsieur" ou "patron", c'est uniquement pour se moquer d'eux. Malgré leurs personnalités complètement opposées, il a beaucoup de respect envers Jorge.
+4=À l'instar de Malt, Bourbon est l'un des pionniers de la technologie aérienne et de ses progrès effrénés. Bien qu'il soit communément reconnu comme "ancien membre de la Guilde", en réalité, il n'a jamais été membre : Il faisait partie des fondateurs de la Guilde, avant qu'elle ne devienne une organisation nationale. Il travaillait aux côtés de Malt pour rétablir la paix dans le ciel, mais finit par s'opposer à ses choix lors de la refonte de la Guilde, et choisit de la quitter.
+5=Suite à cela, Bourbon a formé ce que la Guilde appelle "la Résistance". Cependant, il n'est pas question d'organisation comme la Guilde, mais plutôt d'un mouvement collectif, sans hiérarchie. Ainsi, même s'il est à la tête de l'initiative, il n'exerce pas d'autorité sur ses camarades.
+
+< LORE_POYO >
+1=Poyo Onoe est une renarde de première année à l'école St. Tillante.
+2=Aime : Le kitsune udon, ne pas se mettre la pression\nN'aime pas : Les légumes amers
+3=Habituée à créer l'ambiance naturellement, Poyo est très souvent le centre de l'attention parmi son groupe d'amies. Elle préfère tout prendre à la légère, mais ne rate pas une occasion pour s'extasier.
+4=Poyo est une joueuse hors-paire dans les jeux de hasards. Son instinct seul lui a garanti un taux de victoires inhabituellement élevé sur 100% Orange Juice.
+5=Poyo est amie avec Chuu, Haruka et Kanata depuis l'enfance. Elle s'entraîne aux arts martiaux.
+
+< LORE_CHUU >
+1=Chuu est une étudiante de première année à l'école St. Tillante. Elle préfère porter des vêtements simples.
+2=Aime : Les ramen, les activités en groupe\nN'aime pas : Le sport, la violence
+3=Préférant ne pas se faire remarquer, Chuu fait de son mieux pour rester discrète lorsqu'elle est avec ses amies. Malgré cela, elle porte des piercings aux oreilles en guise d'accessoire. Un choix étonnant, mais elle est encore en train de se découvrir, après tout.
+4=Lorsque Chuu s'énerve, ça peut vite dégénérer en rage intense. C'est pourquoi elle préfère éviter les coups audacieux sur 100% Orange Juice, afin de faire profil bas, même si son taux de victoires en prend un coup.
+5=Son nom complet est Chuu Haifun. En cas de panique, son passé de délinquante a tendance à prendre le dessus. Autrefois, elle se battait souvent aux côtés de Renko, mais elles ont pris des chemins différents.
+
+< LORE_HARUKA >
+1=Haruka passe sa première année à l'école St. Tillante. Elle ne gagne pas souvent à 100% Orange Juice, car elle préfère jouer pour s'amuser plutôt que pour gagner.
+2=Aime : Les frites, le sport, cuisiner\nN'aime pas : Les listes de calories
+3=Elle est la plus jeune des deux jumelles Kisaragi. Haruka s'avère être une bonne diplomate et s'entend avec pratiquement tout le monde. Étant donné que les autres membres du groupe ne savent pas négocier, elle s'en occupe presque toujours.
+4=Haruka aime tellement les choses mignonnes qu'elle a tendance à dilapider tout son argent de poche dans cet intérêt restreint. Elle aime beaucoup les idols.
+
+< LORE_KANATA >
+1=Une étudiante de première année à l'école St. Tillante, et la sœur jumelle de Haruka. Kanata perd souvent à 100% Orange Juice, non pas par manque de talent, mais par manque de chance.
+2=Aime : La science, résoudre des mystères\nN'aime pas : Le sport, l'horreur
+3=Elle est très peu sportive, mais a toujours été un peu plus intelligente que la moyenne. De ce fait, tout le monde la voit comme une génie, et elle a fini par vêtir cette image. En réalité, les génies de son niveau ne sont pas bien rares.
+4=Kanata a tendance à bluffer, et parle parfois sans réfléchir, mais son image de génie donne de la valeur à tout ce qu'elle raconte. Ça lui a d'ailleurs sauvé la mise maintes et maintes fois. Cette image lui fait aussi éviter les exercices physiques, qu'elle a en horreur.
+
+< LORE_POPOMI >
+1=Mari Popomi est en troisième année à l'école St. Tillante. Elle était autrefois membre du club 100% OJ de l'école, avant sa dissolution. Elle est du genre à prendre toute opération très au sérieux.
+2=Aime : Le fromage, s'entraîner\nN'aime pas : Les flemmards, perdre
+3=En tant que joueuse extrêmement enthousiaste, Popomi fut élue mascotte de 100% Orange Juice lors d'un concours officiel. Lorsqu'elle était encore Marie Poppo, on la voyait comme le symbole du jeu lui-même.
+4=Cependant, à force de continuellement jeter les dés jour et nuit, Popomi fut atteinte d'une tendinite sévère au poignet. Maintenant incapable de jeter les dés, elle a complètement disparu de la communauté de 100% Orange Juice.
+5=Lorsque ses camarades ont formé le nouveau club de 100% OJ, Popomi tenta de les avertir sur les dangers de ce jeu, avant que Poyo la convainque de rejoindre le club elle aussi. Elle est une joueuse de 100% Orange Juice hors-paire, mais du fait de sa blessure, elle ne peut montrer son vrai talent que brièvement.
+
+< LORE_MIMOMO >
+1=Majikawa Mimomo est en troisième année à l'école St. Tillante. Présidente du conseil des étudiants, elle est admirée pour ses efforts et son style gyaru.
+2=Aime : Les festivals, la mode\nN'aime pas : Travailler
+3=Mimomo a pour objectif de rajouter un peu de piquant dans sa jeunesse, et de faciliter la vie de tout le monde. L'école est suffisemment laxiste pour que même ses tenues les plus ostentatoires n'enfreignent le règlement.
+4=Mimomo et Popomi se connaissent depuis leur première année à l'école. Leurs personnalités se contredisent sur beaucoup d'aspects, mais elles arrivent quand même à être très proches. Autrement dit, elles font bien la paire.
+5=Elle ne joue presque jamais à 100% Orange Juice. Ses maigres connaissances du jeu viennent de sa proximité avec Popomi. Lorsque cette dernière défia Poyo pour la dissuader de fonder le nouveau club, Popomi a dû l'obliger à jouer à ses côtés. Malgré cela, Mimomo a finalement choisi de rejoindre le club elle-même. Elle est accompagnée par la chance du débutant.
+
+< LORE_KURIE >
+1=Amatsukuri Kurie est professeur à l'école St. Tillante, dont Poyo fait partie des élèves. Connaissant le passé de Popomi, elle encouragea Poyo à lui parler en personne, dans l'espoir qu'elle puisse convaincre Popomi de jouer à 100% Orange Juice à nouveau.
+2=Aime : Les étudiants, le travail acharné\nN'aime pas : Le mois de Mars
+3=Kurie fait de son mieux pour garantir un avenir radieux aux enfants égarés. Elle-même joueuse de 100% Orange Juice, elle accepta de devenir conseillère du club sans sourciller.
+4=Kurie a une drôle d'obsession envers les uniformes à col montant, si bien qu'elle en porte un elle-même. Elle a toujours le cafard les jours de remise des diplômes.
+
+< LORE_RINSE >
+1=Sudou Rinse est en troisième année à l'académie Au Vent Harmonieux. Elle est la fille du principal, et capitaine du club de 100% OJ Club hautement respecté de l'académie. Elle est de nature délicate et bourgeoise.
+2=Aime : Ses amis d'enfance\nN'aime pas : Le travail laborieux
+3=Malgré ses bonnes manières et son amabilité, Rinse peut se montrer très têtue, et suit ses envies sans réfléchir aux conséquences. Elle est très intelligente, et expérimentée aux jeux de société. Sa présence peut s'avérer intimidante pour certains.
+4=Rinse est une amie proche de Haruka et Kanata depuis l'enfance. Elles la voient toutes les deux comme une grande sœur, ce qui n'est pas sans la réjouir. Elle a tendance à perdre de son sang-froid lorsque les jumelles sont présentes.
+5=Elles jouent toutes les trois à 100% Orange Juice depuis l'enfance. Rinse a toujours masqué son véritable talent face aux jumelles pour que les matchs restent équitables. Du moins, jusqu'à ce que les deux clubs se rencontrent...
+
+< LORE_SUISHOU >
+1=Yukimura Suishou est en troisième année à l'académie Au Vent Harmonieux. Elle fait office de secrétaire pour Rinse, et est vice-capitaine du club 100% OJ de l'académie.
+2=Aime : Les défis, les arts martiaux\nN'aime pas : La natation
+3=Elle est une joueuse expérimentée de 100% Orange Juice, et a beaucoup appris en jouant régulièrement avec Rinse. Elles se comprennent si bien que lorsqu'elles font équipe, leur symbiose peut créer des résultats hors-norme.
+4=Elle est constamment poussée à accompagner Rinse dans ses escapades impromptues, mais pour Suishou, ça fait partie de son travail. Que ça soit à l'académie ou au club de 100% OJ, c'est entièrement grâce à elle si Rinse n'a encore jamais provoqué de catastrophes.
+5=Suishou est difficile à distraire, et affiche presque toujours une expression neutre. Elle pratique couramment les arts martiaux. En outre, elle peut résoudre tous les problèmes à l'aide de sa condition physique et de son sang-froid. Elle fait 1m80, la rendant encore plus imposante.

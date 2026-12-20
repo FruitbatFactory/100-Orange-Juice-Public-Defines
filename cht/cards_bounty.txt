@@ -44,7 +44,7 @@ descr=絨絨在受到傷害時，額外受到1點傷害。
 
 < CARD_BOUNTY_TERRAWYRMER_HUNT >
 name=潛地蛟
-descr=一次受到3點及以上傷害時，潛地蛟ATK、DEF+1，EVD-1，直到戰鬥結束。\n此效果可疊加。
+descr=一次受到至少3點傷害時，潛地蛟ATK、DEF+1，EVD-1，直到戰鬥結束。\n此效果可疊加。
 
 < CARD_BOUNTY_RUFFSHROOM_HUNT >
 name=杏鮑狗

@@ -342,3 +342,68 @@ artist=Azurée
 name=Flying Pomeranius
 desc=Granted to the players who played as Pomeranius a lot. He's a good boy. 
 artist=Coffgirl
+
+< PIN_FLYING_BOURBON >
+name=Flying Bourbon
+desc=Granted to the players who played as Bourbon a lot. Join the rebellion.
+artist=Azurée
+
+< PIN_FLYING_GRAIN >
+name=Flying Grain
+desc=Granted to the players who played as Grain a lot. Beware of his judgement.
+artist=Azurée
+
+< PIN_FLYING_POYO >
+name=Flying Poyo
+desc=Granted to the players who played as Poyo a lot. Now's her time to shine.
+artist=Azurée
+
+< PIN_FLYING_CHUU >
+name=Flying Chuu
+desc=Granted to the players who played as Chuu a lot. She'll help you get a little into it.
+artist=Azurée
+
+< PIN_FLYING_HARUKA >
+name=Flying Haruka
+desc=Granted to the players who played as Haruka a lot. This pin will cheer you up!
+artist=Azurée
+
+< PIN_FLYING_KANATA >
+name=Flying Kanata
+desc=Granted to the players who played as Kanata a lot. Will you know when she's bluffing?
+artist=Azurée
+
+< PIN_FLYING_POPOMI >
+name=Flying Popomi
+desc=Granted to the players who played as Popomi a lot. She won't need to roll dice as this pin.
+artist=Azurée
+
+< PIN_FLYING_MIMOMO >
+name=Flying Mimomo
+desc=Granted to the players who played as Mimomo a lot. This pin has something up her sleeve.
+artist=Azurée
+
+< PIN_FLYING_KURIE >
+name=Flying Kurie
+desc=Granted to the players who played as Kurie a lot. Persistent as a teacher.
+artist=Azurée
+
+< PIN_FLYING_RINSE >
+name=Flying Rinse
+desc=Granted to the players who played as Rinse a lot. The Fierce Young Pin.
+artist=Azurée
+
+< PIN_FLYING_SUISHOU >
+name=Flying Suishou
+desc=Granted to the players who played as Suishou a lot. Don't worry, this pin won't strike back.
+artist=Azurée
+
+< PIN_FLYING_HIMEMOONLIGHT >
+name=Flying Hime (Moonlight)
+desc=Granted to the players who played as Hime (Moonlight) a lot. Always dancing under the moonlight.
+artist=Azurée
+
+< PIN_FLYING_FERNETNOBLE >
+name=Flying Fernet (Noble)
+desc=Granted to the players who played as Fernet (Noble) a lot. This pin has a noble heart. Hmph!
+artist=Azurée

@@ -343,3 +343,68 @@ artist=Azurée
 name=Pomeranius Volando
 desc=Entregado a aquellos jugadores que han jugado en muchas partidas como Pomeranius.\nEs un buen chico. 
 artist=Coffgirl
+
+< PIN_FLYING_BOURBON >
+name=Bourbon Volando
+desc=Entregado a aquellos jugadores que han jugado en muchas partidas como Bourbon.\nÚnete a la rebelión.
+artist=Azurée
+
+< PIN_FLYING_GRAIN >
+name=Grain Volando
+desc=Entregado a aquellos jugadores que han jugado en muchas partidas como Grain.\nTen cuidado con su juicio.
+artist=Azurée
+
+< PIN_FLYING_POYO >
+name=Poyo Volando
+desc=Entregado a aquellos jugadores que han jugado en muchas partidas como Poyo.\nEs su momento de brillar.
+artist=Azurée
+
+< PIN_FLYING_CHUU >
+name=Chuu Volando
+desc=Entregado a aquellos jugadores que han jugado en muchas partidas como Chuu.\nTe ayudará a concentrarte un poco.
+artist=Azurée
+
+< PIN_FLYING_HARUKA >
+name=Haruka Volando
+desc=Entregado a aquellos jugadores que han jugado en muchas partidas como Haruka.\n¡Este pin te alegrará!
+artist=Azurée
+
+< PIN_FLYING_KANATA >
+name=Kanata Volando
+desc=Entregado a aquellos jugadores que han jugado en muchas partidas como Kanata.\n¿Acaso podrás saber cuando está mintiendo?
+artist=Azurée
+
+< PIN_FLYING_POPOMI >
+name=Popomi Volando
+desc=Entregado a aquellos jugadores que han jugado en muchas partidas como Popomi.\nElla no necesitará tirar el dado en este pin.
+artist=Azurée
+
+< PIN_FLYING_MIMOMO >
+name=Mimomo Volando
+desc=Entregado a aquellos jugadores que han jugado en muchas partidas como Mimomo.\nEste pin tiene un as bajo la manga.
+artist=Azurée
+
+< PIN_FLYING_KURIE >
+name=Kurie Volando
+desc=Entregado a aquellos jugadores que han jugado en muchas partidas como Kurie.\nPersevera como profesora.
+artist=Azurée
+
+< PIN_FLYING_RINSE >
+name=Rinse Volando
+desc=Entregado a aquellos jugadores que han jugado en muchas partidas como Rinse.\nEl pin de la Damisela Feroz.
+artist=Azurée
+
+< PIN_FLYING_SUISHOU >
+name=Suishou Volando
+desc=Entregado a aquellos jugadores que han jugado en muchas partidas como Suishou.\nNo te preocupes, este pin no realizará un contraataque.
+artist=Azurée
+
+< PIN_FLYING_HIMEMOONLIGHT >
+name=Hime (Luz de Luna) Volando
+desc=Entregado a aquellos jugadores que han jugado en muchas partidas como Hime (Luz de Luna).\nSiempre bailando bajo la luna.
+artist=Azurée
+
+< PIN_FLYING_FERNETNOBLE >
+name=Fernet (Noble) Volando
+desc=Entregado a aquellos jugadores que han jugado en muchas partidas como Fernet (Noble).\nEste pin tiene un corazón noble. ¡Hmph!
+artist=Azurée

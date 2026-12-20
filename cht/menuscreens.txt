@@ -41,7 +41,7 @@
 星星
 
 < SELECT_PROFILE_EMPTY_SLOT >
-空槽位
+空槽位{}
 
 < SELECT_PROFILE_CARDS >
 卡片
@@ -413,7 +413,7 @@
 全世界的甜點被拯救了！\n（至少這一次……）
 
 < PLAYMENU_EVENT_GAMESPLAYED >
-已進行場數：%d
+已進行場數：{}/{}
 
 < PLAYMENU_EVENT_BONUSITEMS >
 獎勵物品：%d/%d
@@ -1164,6 +1164,24 @@ QP還想多玩一會！夏日野獸復活了！
 < PLAYMENU_EVENT_RESPLENDENTRIVALS_INSTRUCTION_COMPLETE >
 恭喜你！你滿足了姬世的期望，獲得了她的認可！\n你還可以繼續完成任務，每完成一個任務都可以獲得額外的橙子獎勵。
 
+< PLAYMENU_EVENT_PURESPANIC_INSTRUCTION_MAIN >
+廚房亂成了一鍋粥！快來幫廚師長準備創意食材吧！
+
+< PLAYMENU_EVENT_PURESPANIC_INSTRUCTION_01 >
+在任意遊戲模式下，只要開啟活動模式進行遊戲，就可以推進活動進度。
+
+< PLAYMENU_EVENT_PURESPANIC_INSTRUCTION_02 >
+本次活動具有一種全新的場地事件，甜點時間！每經過4輪時間，所有玩家可獲得一張“奇怪的食材”卡片。
+
+< PLAYMENU_EVENT_PURESPANIC_INSTRUCTION_03 >
+“奇怪的食材”使用時無需COST，但你需要先滿足它的觸發條件！“奇怪的食材”在使用時會消耗所有已觸發的同名卡片，以增強其使用效果。
+
+< PLAYMENU_EVENT_PURESPANIC_INSTRUCTION_04 >
+和其他幫廚一起為廚師長準備食材，幫助“純潔”應對絡繹不絕的顧客們吧！每個人的努力都很重要！
+
+< PLAYMENU_EVENT_PURESPANIC_INSTRUCTION_COMPLETE >
+在你的幫助下，“純潔”成功度過了危機！通過努力，你換來了使用員工休息室的機會，還能享用美味的點心。你可以繼續在“純潔”幫忙，賺取更多的季節限定代幣。
+
 < PLAYMENU_EVENT_NEXT_GOAL >
 下一個目標：
 
@@ -1558,5 +1576,61 @@ Ultimate Weapon Girl（獎勵曲目）
 < MUSIC_BAKER_BREAKER >
 星之糕點破壞者
 
+< EXPEDITE_TITLE_SCREEN>
+跳過標題菜單
+
+< TITLE_SCREEN_SETTINGS > 
+標題界面設置
+
+< TITLE_SCREEN_BG_MODE >
+模式
+
+< TITLE_SCREEN_BG_MODE_RANDOM >
+隨機
+
+< TITLE_SCREEN_BG_MODE_SELECT >
+選擇
+
+< TITLE_SCREEN_BG_MODE_DEGRADE >
+漸變
+
+< TITLE_SCREEN_BG_MODE_SELECTED >
+已選擇
+
+< TITLE_SCREEN_BG_MODE_COLOR1 >
+顏色1
+
+< TITLE_SCREEN_BG_MODE_COLOR2 >
+顏色2
+
+< TITLE_SCREEN_BG_MODE_COLOR3 >
+顏色3
+
+< TITLE_SCREEN_BG_MODE_COLOR4 >
+顏色4
+
+< GAMEPLAY_UI >
+遊戲界面
+
+< GAMEPLAY_UI_HAND_FORMAT >
+持牌方式
+
+< GAMEPLAY_UI_HAND_FAN >
+扇形
+
+< GAMEPLAY_UI_HAND_STRAIGHT >
+水平
+
+< GAMEPLAY_UI_HAND_VSHAPE >
+V形
+
+< GAMEPLAY_UI_HAND_WAVE >
+波形
+
+< GAMEPLAY_UI_HAND_USHAPE >
+U形
+
+< MUTE_ON_SPEEDUP >
+加速時靜音（可降低崩潰概率）
 
 [EOF]

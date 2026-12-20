@@ -385,11 +385,11 @@ descr=On turn start, lose 1 HP. Heal 1 HP for every damage dealt. Norma checks a
 
 < CARD_LUCKYCHARM_EFFECT >
 name=Lucky Charm
-descr=On turn start, gain (your Lvl) Stars. Cannot use any other cards.\nOn defeat, give (your Lvl) x 3 more Stars.
+descr=On turn start, gain (your Lvl) Stars. Cannot use any other cards.\nOn defeat, give (your Lvl) x3 more Stars.
 
 < CARD_MONOCOQUE_EFFECT >
 name=Metallic Monocoque
-descr=When receiving damage from a non-battle effect, that damage is reduced by 1, and you lose (your Lvl) x 2 Stars.
+descr=When receiving damage from a non-battle effect, that damage is reduced by 1, and you lose (your Lvl) x2 Stars.
 
 < CARD_SAINTEYES_EFFECT >
 name=Saint Eyes
@@ -763,11 +763,11 @@ descr=If another player suffers KO, they recover instantly with full HP.
 
 < CARD_HYPER_HARUKA_PERSONAL_EFFECT >
 name=Hyped!
-descr=When another player suffers KO, gain (their Lvl) x 5 Stars. This effect can stack with multiple Hype Bringer active.
+descr=When another player suffers KO, gain (their Lvl) x5 Stars. This effect can stack with multiple Hype Bringer active.
 
 < CARD_INTELLECTUALBLUFF_EFFECT >
 name=Intellectual-Sounding Bluff
-descr=If the next card you play is the setter's Chosen type: They gain 2 Wins and (your Lvl) x 10 Stars.\nDeclared only: They take 2 damage.
+descr=If the next card you play is the setter's Chosen type: They gain 2 Wins and (your Lvl) x10 Stars.\nDeclared only: They take 2 damage.
 
 < CARD_TICKEDOFF_EFFECT >
 name=We're Ticked Off!
@@ -823,7 +823,11 @@ descr=Next time you take damage, gain (your Lvl) Stars. Does not stack.
 
 < CARD_EFFECT_RINSE_FIERCEYOUNGLADY >
 name=Fierce Young Lady
-descr=Next time you take damage in battle, gain (your Lvl) x2 Stars for every point of damage (up to 9 damage). If you paid as much or more to play a battle card than gained from this effect, heal to full HP at the end of the battle. This effect is removed upon KO. 
+descr=Next time you take damage in battle, gain (your Lvl) x2 Stars for every point of damage (up to 9 damage). If you paid as much or more to play a battle card than gained from this effect, heal to full HP at the end of the battle. This effect is removed upon KO.
+
+< CARD_EFFECT_WINTER2026_INGREDIENT >
+name=Pures' Christmas Special
+descr=Gain +1 ATK, DEF, and EVD for each stack.
 
 < CARD_EFFECT_CHAOS_GM_TRAPCARD >
 name=Trap Card

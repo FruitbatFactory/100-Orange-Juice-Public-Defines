@@ -170,7 +170,7 @@ artist=Azurée
 
 < PIN_FLYING_MIUSAKI >
 name=飛翔的美羽咲
-desc=授予使用美羽咲進行過很多場遊戲的玩家。\n這個掛件也是無比堅固。
+desc=授予使用美羽咲進行過很多場遊戲的玩家。\n這枚掛件也是無比堅固。
 artist=Azurée
 
 < PIN_FLYING_REPA >
@@ -210,7 +210,7 @@ artist=Azurée
 
 < PIN_FLYING_MIRA >
 name=飛翔的米拉
-desc=授予使用米拉進行過很多場遊戲的玩家。\n這個掛件就是英雄的象徵。
+desc=授予使用米拉進行過很多場遊戲的玩家。\n這枚掛件就是英雄的象徵。
 artist=Azurée
 
 < PIN_FLYING_YUUKI >
@@ -225,7 +225,7 @@ artist=Azurée
 
 < PIN_FLYING_SUGURI46 >
 name=飛翔的須玖莉（460億年）
-desc=授予使用須玖莉（460億年）進行過很多場遊戲的玩家。\n她讓這個掛件也變得雙倍可愛了。
+desc=授予使用須玖莉（460億年）進行過很多場遊戲的玩家。\n她讓這枚掛件也變得雙倍可愛了。
 artist=Azurée
 
 < PIN_FLYING_SUMIKA >
@@ -342,3 +342,68 @@ artist=Azurée
 name=飛翔的波美拉尼亞斯
 desc=授予使用波美拉尼亞斯進行過很多場遊戲的玩家。\n他是個乖孩子。
 artist=Coffgirl
+
+< PIN_FLYING_BOURBON >
+name=飛翔的波本
+desc=授予使用波本進行過很多場遊戲的玩家。\n加入這場反抗吧。
+artist=Azurée
+
+< PIN_FLYING_GRAIN >
+name=飛翔的格雷因
+desc=授予使用格雷因進行過很多場遊戲的玩家。\n小心他對你的評判。
+artist=Azurée
+
+< PIN_FLYING_POYO >
+name=飛翔的啵悠
+desc=授予使用啵悠進行過很多場遊戲的玩家。\n閃耀的時刻到了。
+artist=Azurée
+
+< PIN_FLYING_CHUU >
+name=飛翔的紬
+desc=授予使用紬進行過很多場遊戲的玩家。\n她能幫你拿出點真本事來。
+artist=Azurée
+
+< PIN_FLYING_HARUKA >
+name=飛翔的春留果
+desc=授予使用春留果進行過很多場遊戲的玩家。\n這枚掛件會為你加油鼓勁！
+artist=Azurée
+
+< PIN_FLYING_KANATA >
+name=飛翔的夏奈多
+desc=授予使用夏奈多進行過很多場遊戲的玩家。\n你能看出她什麼時候在故弄玄虛嗎？
+artist=Azurée
+
+< PIN_FLYING_POPOMI >
+name=飛翔的啵啵美
+desc=授予使用啵啵美進行過很多場遊戲的玩家。\n當掛件就不用丟骰子了。
+artist=Azurée
+
+< PIN_FLYING_MIMOMO >
+name=飛翔的美萌萌
+desc=授予使用美萌萌進行過很多場遊戲的玩家。\n這枚掛件可能還藏了一手。
+artist=Azurée
+
+< PIN_FLYING_KURIE >
+name=飛翔的克莉艾
+desc=授予使用克莉艾進行過很多場遊戲的玩家。\n就像老師一樣堅持不懈。
+artist=Azurée
+
+< PIN_FLYING_RINSE >
+name=飛翔的姬世
+desc=授予使用姬世進行過很多場遊戲的玩家。\n勇猛的掛件。
+artist=Azurée
+
+< PIN_FLYING_SUISHOU >
+name=飛翔的水晶
+desc=授予使用水晶進行過很多場遊戲的玩家。\n別怕，掛件可不會反擊。
+artist=Azurée
+
+< PIN_FLYING_HIMEMOONLIGHT >
+name=飛翔的月夜姬夢
+desc=授予使用月夜姬夢進行過很多場遊戲的玩家。\n總是在月光下翩翩起舞。
+artist=Azurée
+
+< PIN_FLYING_FERNETNOBLE >
+name=飛翔的社交界的菲爾涅特
+desc=授予使用社交界的菲爾涅特進行過很多場遊戲的玩家。\n這枚掛件也有著一顆高貴的心。哼！
+artist=Azurée

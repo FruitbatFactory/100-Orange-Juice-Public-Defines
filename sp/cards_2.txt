@@ -646,7 +646,7 @@ flavor="Sabrás que derribarme no será tarea fácil." ―Rinse
 
 < CARD_HYPER_SUISHOU >
 name=Postura Estilo-Yukimura
-descr=Efecto Guardado: La próxima vez que recibas daño al defender dentro de una batalla, ese daño será cancelado y dañarás a la unidad que lo causó con el mismo valor. Este efecto se perderá al ser noqueado.
+descr=Efecto Guardado: La próxima vez que recibas daño al defender dentro de una batalla, ese daño será cancelado y dañarás a la unidad que lo causó con el mismo valor. Si no logras evadir un ataque, te noquearán. Este efecto se perderá al ser noqueado.
 flavor="El Estilo Yukimura deja a todos los ataques de lado." ―Suishou
 
 < CARD_GIFT_RANGEDTRAPS >
@@ -948,6 +948,49 @@ flavor=
 name=Aterrorizar
 descr=Selecciona a un enemigo noqueado. Recibirán REC+3 hasta recuperarse. Este efecto puede ser guardado más de una vez.
 flavor=
+
+< CARD_WINTER2026_INGREDIENT >
+name=Ingrediente Extraño
+descr=Esta carta no puede ser usada o removida de tu mano.##(Activación: {}): Duración: X Capítulos.\nRecibes +X ATK, DEF y EVD, la X siendo tu número de Ingredientes Extraños activados en mano. Esta carta no puede ser removida de tu mano, y descartará todos los Ingredientes Extraños activados en mano al ser usada. Ignora los efectos de las unidades que niegan el uso de esta carta.
+
+< CARD_WINTER2026_INGREDIENT_TRIGGER_0 >
+Derrota a una unidad salvaje
+
+< CARD_WINTER2026_INGREDIENT_TRIGGER_1 >
+Usa cartas{0}
+
+< CARD_WINTER2026_INGREDIENT_TRIGGER_2 >
+Cae en paneles de Estrellas{0}
+
+< CARD_WINTER2026_INGREDIENT_TRIGGER_3 >
+Cae en paneles de Pérdidas{0}
+
+< CARD_WINTER2026_INGREDIENT_TRIGGER_4 >
+Cae en paneles de Batallas{0}
+
+< CARD_WINTER2026_INGREDIENT_TRIGGER_5 >
+Cae en paneles de Cartas{0}
+
+< CARD_WINTER2026_INGREDIENT_TRIGGER_6 >
+Cae en paneles de Teletransportación{0}
+
+< CARD_WINTER2026_INGREDIENT_TRIGGER_7 >
+Cae en paneles de Hogar{0}
+
+< CARD_WINTER2026_INGREDIENT_TRIGGER_8 >
+Cura PV{0}
+
+< CARD_WINTER2026_INGREDIENT_TRIGGER_9 >
+Recibe daño{0}
+
+< CARD_WINTER2026_INGREDIENT_TRIGGER_10 >
+Descarta cartas{0}
+
+< CARD_WINTER2026_INGREDIENT_TRIGGER_11 >
+Usa cartas de Impulso o Evento{0}
+
+< CARD_WINTER2026_INGREDIENT_TRIGGER_12 >
+Usa cartas de Batalla o Trampa{0}
 
 < CARD_GENERIC_BATTLE >
 name=Carta de Batalla

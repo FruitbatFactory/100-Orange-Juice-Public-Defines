@@ -395,7 +395,7 @@ flavor=
 
 < CARD_BOSS_COOP_PRESENT >
 name=プレゼント
-descr=ランダムなパネルにトラップを\nセットする。
+descr=ランダムなマスにトラップを\nセットする。
 flavor=
 
 < CARD_BOSS_COOP_HEADLESS_CHICKEN >
@@ -715,7 +715,7 @@ flavor=
 
 < CARD_BOSS_COOP_HIDE_AND_SEEK >
 name=かくれんぼ
-descr=ランダムなパネルにワープする。次のバトルまで移動しない。\n以降、アクティブ状態で毎ターン2テンションを得る。
+descr=ランダムなマスにワープする。次のバトルまで移動しない。\n以降、アクティブ状態で毎ターン2テンションを得る。
 flavor=
 
 < CARD_BOSS_COOP_SPLASH_WATER >
@@ -815,7 +815,7 @@ flavor=
 
 < CARD_BOSS_COOP_CHASE_AROUND >
 name=追い回し
-descr=全ユニットがランダムなパネルにワープする。
+descr=全ユニットがランダムなマスにワープする。
 flavor=
 
 < CARD_BOSS_COOP_QUAKE >

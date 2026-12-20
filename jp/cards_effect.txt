@@ -827,6 +827,11 @@ descr=自身が次にダメージを受けた時、レベル分のスターを�
 name=猛き令嬢
 descr=次に自身がバトルでダメージを受けた時、1ダメージにつき自身のレベル×2スターを得る（上限：9ダメージ）。自身がバトルカードを使うために支払ったコストが、この効果で獲得したスター以上の時、バトル終了時にHPが全回復する。ダウンした時、この効果は失われる。
 
+< CARD_EFFECT_WINTER2026_INGREDIENT >
+name=ぴゅあーずのクリスマススペシャル
+descr=1スタック毎にATK・DEF・EVD+1。
+Gain +1 ATK, DEF, and EVD for each stack.
+
 < CARD_EFFECT_CHAOS_GM_TRAPCARD >
 name=トラップカード
 descr=ランダムなトラップカードがランダムなマスに置かれる。

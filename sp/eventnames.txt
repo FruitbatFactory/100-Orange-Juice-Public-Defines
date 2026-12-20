@@ -52,4 +52,7 @@ Chocolate Para las Diosas de los Dulces
 < EVENTNAME_SUMMER2026 >
 Rivales Resplandecientes
 
+< EVENTNAME_WINTER2026 >
+Pánico en Pures
+
 [EOF]

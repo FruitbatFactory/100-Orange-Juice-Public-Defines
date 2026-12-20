@@ -52,4 +52,7 @@
 < EVENTNAME_SUMMER2026 >
 絢爛競爭者
 
+< EVENTNAME_WINTER2026 >
+純潔打工記
+
 [EOF]

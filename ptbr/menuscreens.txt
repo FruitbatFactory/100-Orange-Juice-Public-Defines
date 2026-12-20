@@ -429,7 +429,7 @@ Quando estiver carregando pelo menos 500 Chocolates, guarde-os em um painél de 
 Os doces do mundo foram salvos!\n(Por enquanto, pelo menos...)
 
 < PLAYMENU_EVENT_GAMESPLAYED >
-Partidas jogadas: %d
+Partidas jogadas: {}/{}
 
 < PLAYMENU_EVENT_BONUSITEMS >
 Itens Bônus: %d/%d
@@ -1163,6 +1163,24 @@ Aprimore suas habilidades através dos desafios para mostrar à Rinse do que o c
 < PLAYMENU_EVENT_RESPLENDENTRIVALS_INSTRUCTION_COMPLETE >
 Parabéns! Você atendeu às expectativas de Rinse e conquistou a aprovação dela! Você pode continuar completando as tarefas do evento para ganhar Laranjas extras a cada desafio concluído.
 
+< PLAYMENU_EVENT_PURESPANIC_INSTRUCTION_MAIN >
+Pânico na cozinha! Ajude a fornecer ingredientes artísticos ao Chef!
+
+< PLAYMENU_EVENT_PURESPANIC_INSTRUCTION_01 >
+Você pode progredir no evento em qualquer modo de jogo, desde que jogue com o modo de evento ativado.
+
+< PLAYMENU_EVENT_PURESPANIC_INSTRUCTION_02 >
+O evento adiciona um novo Evento de Campo a cada partida: Hora da Sobremesa! A cada 4 capítulos, todos os jogadores recebem uma carta de Ingrediente aleatória.
+
+< PLAYMENU_EVENT_PURESPANIC_INSTRUCTION_03 >
+A carta pode ser jogada gratuitamente — mas apenas após cumprir sua condição de Ativação! Ao jogá-la, você consumirá todas as suas cartas de Ingrediente Ativadas para obter poder extra.
+
+< PLAYMENU_EVENT_PURESPANIC_INSTRUCTION_04 >
+Forneça ao Chef uma grande quantidade de ingredientes, junto com os outros auxiliares de cozinha, para ajudar o Pures a enfrentar a onda de clientes famintos! A contribuição de todos é importante!
+
+< PLAYMENU_EVENT_PURESPANIC_INSTRUCTION_COMPLETE >
+Você esteve à altura do momento! Ao oferecer mão de obra não qualificada, você conquistou o direito de praticar suas habilidades na sala dos funcionários de Pures, além de ganhar guloseimas saborosas. Você pode continuar ajudando no Pures para conseguir mais dinheiro sazonal.
+
 < PLAYMENU_EVENT_NEXT_GOAL >
 Próxima meta:
 
@@ -1529,9 +1547,81 @@ Você pode usar Estrelas ganhadas em partidas para comprar mais pacotes Booster 
 Segure o botão esquerdo para acelerar
 
 < MENU_CSELECT_DIFFICULTY_LABEL >
-DIFFICULDADE
+DIFICULDADE
 
 < MENU_CHAOS_GM_SELECT_POWER >
 Selecione um Poder de Mestre de Jogo
+
+< MUSIC_ULTIMATE_WEAPON >
+Ultimate Weapon Girl
+
+< MUSIC_ULTIMATE_WEAPON_INSTRUMENTAL >
+Ultimate Weapon Girl (Instrumental)
+
+< MUSIC_ULTIMATE_WEAPON_SPECIAL >
+Ultimate Weapon Girl (Faixa Bônus)
+
+< MUSIC_PUDDING_POP >
+Pudding Pop
+
+< MUSIC_BAKER_BREAKER >
+Star Baker Breaker
+
+< EXPEDITE_TITLE_SCREEN>
+Acelerar a Tela de Título
+
+< TITLE_SCREEN_SETTINGS > 
+Configurações da Tela de Título
+
+< TITLE_SCREEN_BG_MODE >
+Modo
+
+< TITLE_SCREEN_BG_MODE_RANDOM >
+Aleatório
+
+< TITLE_SCREEN_BG_MODE_SELECT >
+Selecionar
+
+< TITLE_SCREEN_BG_MODE_DEGRADE >
+Gradiente
+
+< TITLE_SCREEN_BG_MODE_SELECTED >
+Selecionado
+
+< TITLE_SCREEN_BG_MODE_COLOR1 >
+Cor 1
+
+< TITLE_SCREEN_BG_MODE_COLOR2 >
+Cor 2
+
+< TITLE_SCREEN_BG_MODE_COLOR3 >
+Cor 3
+
+< TITLE_SCREEN_BG_MODE_COLOR4 >
+Cor 4
+
+< GAMEPLAY_UI >
+Interface de Jogo
+
+< GAMEPLAY_UI_HAND_FORMAT >
+Formato da Mão
+
+< GAMEPLAY_UI_HAND_FAN >
+Leque
+
+< GAMEPLAY_UI_HAND_STRAIGHT >
+Reto
+
+< GAMEPLAY_UI_HAND_VSHAPE >
+Formato-V
+
+< GAMEPLAY_UI_HAND_WAVE >
+Onda
+
+< GAMEPLAY_UI_HAND_USHAPE >
+Formato-U
+
+< MUTE_ON_SPEEDUP >
+Mutar em Acelerado (Diminui as chances de crashar)
 
 [EOF]

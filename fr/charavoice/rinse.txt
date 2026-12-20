@@ -96,7 +96,7 @@
 <0095> Allons décrocher les étoiles.
 <0096> J'espère faire le bon choix.
 <0097> Allons tous les clouer au sol.
-<0098> Je décrocherai la victoire, quitte à sortir mes griffes.
+<0098> Je décrocherai la victoire coûte que coûte.
 <0099> Ce n'est qu'un jeu. Une petite guerre\nne peut pas faire de mal.
 <0100> Comme toujours, je me battrai dans l'élégance.
 <0101> Je m'appelle Sudou Rinse.
@@ -106,7 +106,7 @@
 <0105> Ainsi, que la partie commence.
 <0106> Je vais gagner avec grâce et élégance.
 <0107> Hihihi, nous allons nous amuser.
-<0108> Méfiez-vous de moi.
+<0108> Je vous conseille de vous méfier.
 <0109> Qu'avez-vous pensé de mon pouvoir ?
 <0110> Hihi, une bien belle partie.
 <0111> Je ne me lasse jamais de cet instant.
@@ -142,15 +142,15 @@
 <0141> Suishou, c'est à toi de jouer.
 <0142> Aurais-tu l'obligeance de me remplacer ?
 <0143> Je place tous mes espoirs en toi, Suishou.
-<0144> Suishou, montre-moi ta technique.
-<0145> Ne t'en fais point, Suishou. Je m'en occupe.
+<0144> Suishou, montre-nous donc ta technique.
+<0145> Je m'occupe du reste, Suishou.
 <0146> Puis-je prendre ta place pour le moment ?
 <0147> Laisse-moi ta place un instant. J'aimerais jouer, moi aussi.
 <0148> Suishou, reviens.
-<0149> Comment vas-tu, Haru ?
+<0149> Haru chérie ! Comment vas-tu ?
 <0150> Cela faisait longtemps, Haru. Viens donc jouer avec Riri.
 <0151> Une partie de 100% OJ avec Haru... je suis comblée...
-<0152> Une partie de 100% OJ toutes les deux... ça me rend nostalgique.
+<0152> Une partie de 100% OJ toutes les deux...\nça me rend nostalgique.
 <0153> Kana chérie, viens jouer avec Riri.
 <0154> Toujours aussi adorable, Kana.
 <0155> Tu as tellement grandi, Kana.
@@ -158,7 +158,7 @@
 <0157> Je ne pensais pas encore croiser le fer avec toi, Marie.
 <0158> Marie, ai-je tort de croire que tu t'es rouillée ?
 <0159> Évidemment, il n'est pas question de se retenir, Marie.
-<0160> J'avais des doutes, mais... ta passion n'a décidément point changé.
+<0160> J'avais des doutes, mais...\nta passion n'a décidément point changé.
 <0161> Oh, mais c'est ma carte.
 <0162> Ça me brise le cœur de me séparer de la carte d'Haru...
 <0163> La carte de Kana...! Il faut absolument que je la retrouve.

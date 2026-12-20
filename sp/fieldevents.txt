@@ -118,3 +118,11 @@ descr=El campo de juego actual cambiará a uno aleatorio.\n\nFrecuencia: Cada 6 
 < FIELDEVENT_CLASHOFCAKES >
 name=Pasteles
 descr=Todos los jugadores recibirán la carta: "El Pastel Falso de Mio".\n\nFrecuencia: Cada 6 capítulos.
+
+< FIELDEVENT_TRICKANDTREAT >
+name=Truco o Trato
+descr=Todos los jugadores recibirán un caramelo de Halloween.\n\nFrecuencia: Cada 3 capítulos.
+
+< FIELDEVENT_INGREDIENTS >
+name=¡Hora del Postre!
+descr=Todos los jugadores recibirán un "Ingrediente Extraño".\n\nFrecuencia: Cada 4 capítulos.

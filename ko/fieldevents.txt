@@ -118,3 +118,11 @@ descr=현재 필드가 다른 무작위 필드로 변경된다.\n\n빈도: 6챕�
 < FIELDEVENT_CLASHOFCAKES >
 name=케이크
 descr=모든 플레이어가 "미오의 잘못된 케이크" 카드를 받는다.\n\n빈도: 6챕터마다
+
+< FIELDEVENT_TRICKANDTREAT >
+name=트릭 앤 트리트
+descr=모든 플레이어가 할로윈 캔디를 받는다.\n\n빈도: 3챕터마다
+
+< FIELDEVENT_INGREDIENTS >
+name=간식시간
+descr=모든 플레이어가 "이상한 재료" 카드를 받는다.\n\n빈도: 4챕터마다

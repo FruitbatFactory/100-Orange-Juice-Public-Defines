@@ -509,7 +509,7 @@ descr=戰鬥結束時，防禦每抵消1點傷害獲得1層硬化鱗片（最多
 
 < CARD_UNIT_POMERANIUS >
 name=波美拉尼亞斯
-descr=當你的HP為上限及以上時，不會觸發踩到的陷阱卡。
+descr=當你的HP達到或超過上限時，不會觸發踩到的陷阱卡。
 
 < CARD_COOP_UNIT_WATTY >
 name=沃緹
@@ -653,7 +653,7 @@ descr=
 
 < CARD_UNIT_RINSE >
 name=姬世
-descr=在你的回合開始時，獲得「千金的力量」。\n儲備效果：下次受到傷害時，獲得你等級數的STAR。若受到的是戰鬥傷害，造成該傷害的角色也獲得同樣數量的STAR。
+descr=在你的回合開始時，獲得「千金的力量」效果。\n儲備效果：下次受到傷害時，獲得你等級數的STAR。若受到的是戰鬥傷害，造成該傷害的角色也獲得同樣數量的STAR。
 
 < CARD_UNIT_SUISHOU >
 name=水晶

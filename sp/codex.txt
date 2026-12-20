@@ -5,7 +5,7 @@
 4=Ella es capaz de crear todas las herramientas que necesite y volar a través de los cielos a una velocidad increíble.
 
 < LORE_QP >
-1=Una chica híbrida humano-Pomeraniano que siempre está llena de energía, QP es una chica honesta pero tonta atraída por la emoción.
+1=Una chica híbrida humano-Pomeraniano de 14 años que siempre se encuentra llena de energía, QP es una chica honesta pero tonta atraída por la emoción.
 2=Le gusta: El pudín.\nNo le gusta: Los matones.
 3=A esta chica-perro le gusta el pudín más que nada en el mundo, su emoción por él siempre estando presente.
 4=Se lleva bien con los conejos.
@@ -436,3 +436,77 @@
 2=Le gusta: El té negro, la decoración\nNo le gusta: Los olores fuertes
 3=Ya que es un perro, Pomeranius tiene un buen sentido del olfato. No le gustan los olores fuertes, tales como el olor de un pescado crudo. Debido a esto, suele tener problemas con Watty.
 4=A pesar de la apariencia felpuda de Pomeranius, él tiene una personalidad sofisticada y meticulosa. Con su maestra, Arnelle, él siempre es todo un caballero, pero por el otro lado, sus enemigos no tendrán un momento de paz con él.
+
+< LORE_GRAIN >
+1=Grain es alguien tranquilo y de pocas palabras. Aunque suele ser estricto, él es justo e imparcial, y muchas personas lo respetan y admiran.
+2=Le gusta: La disciplina\nNo le gusta: El caos, la corrupción
+3=Nació en una familia militar, y fue criado para convertirse en un soldado. Durante sus días dentro de la academia militar, parece haber tenido sus dudas acerca del camino que estaba tomando, y decidió comenzar a beber y disfrutar de la vida nocturna.
+4=Grain es serio por naturaleza y posee una auto-disciplina destacable - aun cuando se divertía, lo hacía con seriedad, siguiendo sus propias reglas.  Uno de sus defectos es el hecho de que solo puede formar nuevas relaciones dentro de una clara jerarquía. Como resultado, el espíritu libre Bourbon, quien no le responde a nadie, es alguien que simplemente no pudo comprender.
+5=Al llegar a los 20 años de edad, Grain lo dejó todo y se dedicó por completo a la vida como soldado. Tras la guerra, dejó la academia militar y ayudó a Malta a establecer un Gremio. Tras el colapso de ese mismo gremio, toda la responsabilidad cayó sobre él en el lugar de Malta, quien ahora se encontraba perdido. Aun así, el no tomó esto como un acto de sacrificio propio, sino que como una parte natural de lidiar con las consecuencias.
+
+< LORE_BOURBON >
+1=Siendo la representación de un espíritu libre y audaz, Bourbon vive una vida libre completamente bajo sus propios términos, y extiende este mismo respeto hacia los estilos de vida de los demás - mientras más extremos sean sus estilos de vida, mejor les caerá a Bourbon. 
+2=Le gusta: Ser salvaje, los espíritus libres\nNo le gusta: El aburrimiento, la burocracia
+3=Sin importarle la jerarquía, Bourbon trata a todos por igual. Le encanta reunirse con otras personas y causar un alboroto con ellas. Los orígenes de Bourbon son desconocidos. Le gusta colocarle sobrenombres familiares y un poco burlones a los demás. Cuando él se refiere al Maestro del Gremio como "Señor Maestro" o a Grain como "Señor Grain", en realidad está siendo sarcástico. Aunque sus personalidades sean completamente opuestas, tiene mucho respeto por Grain.
+4=Al igual que Malta, Bourbon fue uno de los pioneros encantados por el rápido avance de la tecnología en la aviación. Aunque muchos lo conozcan como "un ex-miembro del Gremio", en realidad él fue uno de los fundadores originales del Gremio antes de que se convirtiera en una organización nacional, aunque nunca fue un miembro registrado. Trabajó con Malta hasta que la paz fuera establecida en los cielos, pero entraron en un conflicto sobre si el Gremio realmente debería convertirse en una organización nacional durante su segunda formación, y acabó dejando el Gremio.
+5=Bourbon más tarde formó lo que el Gremio se refería como la Resistencia, aunque sería más correcto decir que tenía unas buenas formas de hacer que las personas se juntaran a su alrededor, en vez de intentar establecer cualquier organización. Por esta razón, mientras que él fue la figura central en este grupo, no había ninguna jerarquía u organización.
+
+< LORE_POYO >
+1=Poyo Oage es una chica zorro que actualmente se encuentra estudiando en el primer año de la Academia Brillante y Resplandeciente.
+2=Le gusta: Kitsune udon, tomarse las cosas con calma\nNo le gusta: Los vegetales amargos
+3=Como una creadora de ambientes muy natural, Poyo tiende a ser el centro de atención de las cuatro chicas. Suele ser tranquila, pero se enoja muy fácilmente.
+4=Poyo es una muy buena jugadora en los juegos de probabilidad, y su porcentaje de victorias en 100% Jugo de Naranja es muy alto simplemente con confiar en sus instintos.
+5=Las amigas de la infancia de Poyo son Chuu, Haruka y Kanata. A veces esconde sus dulces favoritos dentro de su cola.
+
+< LORE_CHUU >
+1=Chuu es una estudiante de primer año en la Academia Brillante y Resplandeciente. Le gusta vestirse con ropa casual.
+2=Le gusta: El ramen, las actividades en grupo\nNo le gusta: Los deportes, la violencia
+3=A Chuu no le gusta recibir atención así que intenta evitar destacarse mucho cuando sale con sus amigas, aunque marca una tendencia de moda al usar piercings en sus orejas. Esto puede ser visto como un contraste extraño, pero una chica que atraviesa la pubertad puede tomar muchas decisiones extrañas.
+4=Chuu puede ser realmente aterradora cuando se enoja. Para no ser el centro de atención, evita hacer jugadas intrépidas y como resultado le cuesta ganar en 100% Jugo de Naranja. 
+5=El nombre completo de Chuu es Chuu Haifun. Cuando las cosas se ponen serias, su lado delincuente sale a la luz. Solía ser compañeras de pelea con Renko, pero escogió un camino diferente.
+
+< LORE_HARUKA >
+1=Haruka es una estudiante de primer año en la Academia Brillante y Resplandeciente. Su porcentaje de victorias en 100% Jugo de Naranja no es muy alto, pero solo porque le gusta jugar para divertirse en vez de jugar para ganar.
+2=Le gusta: La cocina, las papas fritas, los deportes\nNo le gusta: Las etiquetas de información calórica
+3=Siendo la más joven de las gemelas Kisaragi, Haruka tiene excelentes habilidades de comunicación y puede llevarse bien con quien sea. Ya que las otras tres en su grupo de amigas no son muy buenas negociando, ella suele encargarse de eso.
+4=Haruka adora las cosas lindas, pero las adora tanto que suele gastarse todo en ellas y termina quedándose sin dinero en su bolsillo. También le gustan mucho las idols. 
+
+< LORE_KANATA >
+1=Kanata es una estudiante de primer año en la Academia Brillante y Resplandeciente, y la mayor de las gemelas Kisaragi. Kanata suele perder en 100% Jugo de Naranja debido a su mala suerte, pero suele jugar bien.
+2=Le gusta: Resolver misterios, las ciencias.\nNo le gusta: El horror, los deportes
+3=Ya que es un poco más inteligente que la mayoría de los niños que la rodean, las personas suele decir que Kanata es una genio. Aunque las genios de su calibre sean comunes, suele inclinarse mucho hacia esa imagen de si misma.
+4=Kanata suele bromear y decir las cosas como las piensa, pero suele ser percibida de forma positiva gracias a su aura de genio, la cual suele usar para escaparse de muchas situaciones. Ella no es para nada atlética, así que el estereotipo de una genio introvertida suele ser muy conveniente para evitar las actividades físicas.
+
+< LORE_POPOMI >
+1=Mari Popomi es una estudiante de tercer año en la Academia Brillante y Resplandeciente, y un miembro del ex-club de 100% OJ. Ella es el tipo de persona que toma todos sus compromisos con seriedad.
+2=Le gusta: Entrenar, el queso\nNo le gusta: Perder, la gente perezosa
+3=Siendo una jugadora muy entusiasta, Popomi fue seleccionada en un concurso oficial para ser la mascota de 100% Jugo de Naranja, y como Marie Poppo fue considerada como el símbolo del juego en sí.
+4=Aun así, como resultado de tirar el dado todos los días y todas las noches, Popomi desarrolló una severa tendinitis en su muñeca. Tras no poder seguir tirando el dado, desapareció de la comunidad de 100% Jugo de Naranja.
+5=Cuando sus juniors formaron el nuevo club de 100% OJ, Popomi les advirtió sobre los riesgos del juego, pero Poyo eventualmente la convenció a unirse al club. Ella es una excelente jugadora de 100% OJ, pero debido a su vieja herida, solo puede mostrar su verdadero poder por un periodo de tiempo muy corto.
+
+< LORE_MIMOMO >
+1=Majikawa Mimomo es una estudiante de tercer año en la Academia Brillante y Resplandeciente. Ella es una leyenda dentro de la escuela debido a su estatus como la presidente estilo-gyaru del consejo estudiantil.
+2=Le gusta: Los eventos tipo-festival, la moda\nNo le gusta: Trabajar
+3=A Mimomo le gusta añadir un poco de brillo adicional a su juventud, y quiere que todos en la escuela estén tranquilos. Gracias a estas reglas y regulaciones escolares tan indulgentes, esta chica de alta moda no viola ninguna de ellas.
+4=Mimomo y Popomi se conocen desde el primer año. A pesar de que sus personalidades tengan un gran contraste entre sí, son amigas cercanas y suelen trabajar muy bien cuando están juntas.
+5=Apoyando a Popomi en su carrera de 100% Jugo de Naranja, Mimomo conoce muy poco acerca de el juego en sí. Cuando Popomi la desafió a Poyo para detener el comienzo del nuevo club de 100% OJ, Mimomo (sin querer hacerlo) se unió a ella — pero luego ambas terminaran uniéndose al club de todas formas. Su talento natural también es muy fuerte en el juego.
+
+< LORE_KURIE >
+1=Amatsukuri Kurie es una profesora a cargo de la clase de Poyo en la Academia Brillante y Resplandeciente. Sabiendo qué es lo que ocurrió en el pasado de Popomi, Motivó a Poyo para que hablara con ella, esperando que hiciera que Popomi volviera a jugar a 100% Jugo de Naranja una vez más.
+2=Le gusta: Los estudiantes, los trabajadores\nNo le gusta: El mes de Marzo
+3=Kurie hará todo lo posible para ayudar a la juventud que se halla desviado del camino hacia un futuro mejor. Siendo una jugadora de 100% Jugo de Naranja ella misma, aceptó felizmente ser la tutora del club.
+4=Kurie está un poco obsesionada con los uniformes con cuellos levantados, a tal punto que usa uno ella misma. La época en la que los estudiantes se gradúan siempre la hace sentir mal.
+
+< LORE_RINSE >
+1=Sudou Rinse es una estudiante de tercer año en la Academia Vientos Resplandecientes, siendo la hija del director, y la capitana de su altamente aclamado club de 100% OJ. Ella es una chica clase alta que aparenta ser muy gentil.
+2=Le gusta: Sus amigas de la infancia\nNo le gusta: El trabajo duro
+3=A pesar de que aparente ser educada y siempre amable con todos, Rinse suele ser muy testaruda y sigue su intuición sin pensar en las consecuencias. Ella es muy inteligente y buena en los juegos, y puede ser muy intimidante para algunas personas.
+4=Rinse ha sido amigas cercanas con Haruka y Kanata desde su infancia. Las gemelas la adoran como una hermana mayor, lo que ella ama mucho. Aunque sea elegante y gentil por naturaleza, suele perder su compostura con facilidad cuando se trata de las gemelas.
+5=Las tres chicas han jugado juntas a 100% Jugo de Naranja desde que eran niñas, y hasta su encuentro de clubs de 100% OJ, Rinse siempre ha ocultado su verdadero poder y jugado con ellas de forma casual para satisfacerlas.
+
+< LORE_SUISHOU >
+1=Yukimura Suishou es una estudiante de tercer año en la Academia Vientos Resplandecientes que trabaja como secretaria y vice-capitana del club de 100% OJ.
+2=Le gusta: Las artes marciales, los desafíos\nNo le gusta: Nadar
+3=Ella tiene un poco de experiencia con 100% Jugo de Naranja, habiéndolo jugado previamente junto a Rinse. Cuando ambas formaron un equipo, su profunda comprensión sobre ellas mismas las llevó a tener un desempeño sobresaliente.
+4=A pesar de que de siempre deba seguir las repentinas incursiones de Rinse, Suishou lo ve como una parte natural de su trabajo. Ella es la razón por la que la actitud caprichosa de Rinse no crea ningún problema visible en la escuela o en el club de 100% OJ.
+5=Llevando una expresión en su rostro que casi nunca cambia, Suishou no aparenta ser alguien nerviosa o excitable, pero es muy proficiente en las artes marciales y puede encargarse de cualquier problema que se aparezca sin mucho esfuerzo. Teniendo 180cm, Suishou es alguien muy alta, haciendo que se vea aparente ser mucho más intimidante como oponente.

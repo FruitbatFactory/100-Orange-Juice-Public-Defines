@@ -466,7 +466,7 @@ flavor=「……」—优空
 
 < CARD_GIFT_LUCKYCHARM >
 name=幸运护符
-descr=在你的回合开始时获得等级数的STAR。\n手牌上限降为1。\n被战斗击倒时，需额外给予等级×3的STAR。
+descr=在你的回合开始时获得你等级数的STAR。\n手牌上限降为1。\n被战斗击倒时，需额外交出你等级×3的STAR。
 flavor=「哇哈～里面装满了星星！太走运了！！」\n—兔萌萌
 
 < CARD_GIFT_METALLICMONOCOQUE >
@@ -621,7 +621,7 @@ flavor=「尝尝我的奇迹吧！」—艾莉
 
 < CARD_HYPER_LULU >
 name=露露的幸运蛋
-descr=只能在2HP及以下使用。\n随机获得以下一种效果：\n·投掷一枚骰子，获得骰子点数×20的STAR。\n·抽取5张卡。\n·恢复所有HP，获得永久ATK、DEF和EVD+1。这个效果只能发动1次。
+descr=只能在HP不高于2时使用。\n随机获得以下一种效果：\n·投掷一枚骰子，获得骰子点数×20的STAR。\n·抽取5张卡。\n·恢复所有HP，获得永久ATK、DEF和EVD+1。这个效果只能发动1次。
 flavor=「马……马上就要生出来了……」—露露
 
 < CARD_HYPER_MARCPILOT_NORMAL >
@@ -796,7 +796,7 @@ flavor=「这就是母亲的包容力啵噗。」—母亲啵噗
 
 < CARD_HYPER_DARKL >
 name=露露是厄运之龙
-descr=只能在2HP及以下使用。\n随机获得以下一种效果：\n·投掷一枚骰子，其他所有玩家失去骰子点数×其等级数的STAR。\n·其他所有玩家随机丢弃1张卡。\n·其他所有玩家HP降至2。
+descr=只能在HP不高于2时使用。\n随机获得以下一种效果：\n·投掷一枚骰子，其他所有玩家失去骰子点数×其等级数的STAR。\n·其他所有玩家随机丢弃1张卡。\n·其他所有玩家HP降至2。
 flavor=「露露是……厄运之龙……」—黑暗露露
 
 < CARD_HYPER_HELLIE >
@@ -861,7 +861,7 @@ flavor=「我可没那么容易倒下哦。」—姬世
 
 < CARD_HYPER_SUISHOU >
 name=雪村流的架势
-descr=储备效果\n下次防御战斗伤害时，消除该伤害，并向对方造成等量伤害。\n倒下时效果结束。
+descr=储备效果\n下次防御战斗伤害时，消除该伤害，并向对方造成等量伤害。\n闪避失败则立即倒下。\n倒下时效果结束。
 flavor=「雪村流可以化解一切攻击。」—水晶
 
 
@@ -904,6 +904,50 @@ flavor=「就、就这么回敬给你！」—亚琉
 name=魅樱的假蛋糕
 descr=选择以下一种效果：\n·吃掉它获得一种随机效果。\n·把它丢向指定的敌人造成1点伤害（场上没有可指定的敌人时则会吃掉）。\n忽略阻止使用这张卡的角色效果。
 flavor=「这什么东西啊——！恶心想吐——！」\n—兔萌萌
+
+< CARD_WINTER2026_INGREDIENT >
+name=奇怪的食材
+descr=无法使用或从手牌中强制移除。##（触发：{}）：持续效果（X轮）\nATK、DEF和EVD+X，X为持有的已触发「奇怪的食材」数量。\n丢弃所有已触发的「奇怪的食材」。\n无法从手牌中强制移除。\n忽略阻止使用这张卡的角色效果。
+flavor=
+
+< CARD_WINTER2026_INGREDIENT_TRIGGER_0 >
+击败1名野怪
+
+< CARD_WINTER2026_INGREDIENT_TRIGGER_1 >
+使用卡片{0}
+
+< CARD_WINTER2026_INGREDIENT_TRIGGER_2 >
+停留在奖励格上{0}
+
+< CARD_WINTER2026_INGREDIENT_TRIGGER_3 >
+停留在掉落格上{0}
+
+< CARD_WINTER2026_INGREDIENT_TRIGGER_4 >
+停留在遭遇格上{0}
+
+< CARD_WINTER2026_INGREDIENT_TRIGGER_5 >
+停留在抽卡格上{0}
+
+< CARD_WINTER2026_INGREDIENT_TRIGGER_6 >
+停留在传送格上{0}
+
+< CARD_WINTER2026_INGREDIENT_TRIGGER_7 >
+停留在HOME格上{0}
+
+< CARD_WINTER2026_INGREDIENT_TRIGGER_8 >
+恢复HP{0}
+
+< CARD_WINTER2026_INGREDIENT_TRIGGER_9 >
+受到伤害{0}
+
+< CARD_WINTER2026_INGREDIENT_TRIGGER_10 >
+丢弃卡片{0}
+
+< CARD_WINTER2026_INGREDIENT_TRIGGER_11 >
+使用增益或事件卡{0}
+
+< CARD_WINTER2026_INGREDIENT_TRIGGER_12 >
+使用战斗或陷阱卡{0}
 
 < CARD_CHAOS_ROOST >
 name=混沌鸡窝

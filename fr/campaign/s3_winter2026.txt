@@ -1,0 +1,327 @@
+// intro
+// (popomi)
+<0000> Ainsi, vous connaissez le grand restaurant “Pures”... Popo est impressionnée.
+// (kanata)
+<0001> Héhéhé. Naturellement. Nous savons tout ce qu'il y a à savoir sur ce restaurant.
+// (haruka)
+<0002> Qu'est-ce qu'il a de si spécial, ce restaurant ? Pour moi, c'est juste notre point de rendez-vous habituel.
+// (poyo)
+<0003> Super nourriture, servie dans la bonne humeur par des serveuses mignonnes ! C'est tout ce que des filles comme nous méritent !
+// (chuu)
+<0004> Quel dommage que les prix aient monté à ce point. C'était moins cher avant.
+// (popomi)
+<0005> Hein, t'es pas au courant ? Cet endroit est passé sous les radars de toute la communauté 100% Orange Juice !
+// (poyo)
+<0006> Hein, vraiment ? Génial !
+// (popomi)
+<0007> Apparemment, c'est à cause de quelques étudiants qui venaient souvent jouer dans ce resto. C'est devenu une telle mode qu'ils ont dû mettre des boîtes à chaque table ! Un paradis pour les novices !
+// (haruka)
+<0008> Des étudiants... dans ce resto... qui jouent à 100% Orange Juice ? Mais c'est nous, ça !
+// (kanata)
+<0009> Eh bien, notre influence dépasse mes attentes d'au moins 20%.
+// (popomi)
+<0010> C'était vous ? Hah. Popo aurait dû s'en douter. Quelle joie d'apprendre combien les juniors aiment partager leur passion pour le jeu !
+// (chuu)
+<0011> Oui, oui. C'est vachement plein, là, par contre, non...?
+// (popomi)
+<0012> Évidemment. Popo pensait s'y rendre à plusieurs reprises depuis qu'elle a recommencé à jouer, mais c'était toujours plein à craquer.
+// (haruka)
+<0013> Mon dieu... J'espère au moins qu'il restera une table ou deux, cette fois.
+// (poyo)
+<0014> On a qu'à aller voir ! Club 100% OJ, en avant !
+// (popomi)
+<0015> Comme Popo le craignait... toutes les tables sont prises.
+// (chuu)
+<0016> POYO !! C'est ta faute, ton influence a trop bien marché ! On aura plus jamais droit à un repas tranquille !!
+// (poyo)
+<0017> Ahaha. Désolée, Chuu. Mais franchement, perso, j'adore ! Sens un peu toute la tension dans l'air ! Les combats acharnés, la joie de la victoire !
+// (popomi)
+<0018> Ça rend Popo nostalgique.
+// (chuu)
+<0019> Bon, plus qu'à se prendre un verre, parce qu'on va clairement pas manger de sitôt.
+// (chris)
+<0020> Oh, Mlle Onoe ! Tout le monde ! Vous voulez une table pour cinq, je suppose ? Désolée, mais l'attente risque d'être...
+// (poyo)
+<0021> Bonjour, Chris ! Pas la peine de vous excuser ! Le restaurant marche, au moins ! C'est une bonne nouvelle, non ?
+// (chris)
+<0022> Ahaha... Je crois qu'il marche même un peu trop bien...
+// (haruka)
+<0023> Tout va bien, Mme Chris ? C'est la première fois que je vous voie dans cet état...
+// (chris)
+<0024> En cette saison, Pures propose un menu plein de délicieuses pâtisseries hivernales ! Je les recommende vivement, et je finis toujours par manger les restes en fin de service !
+// (kanata)
+<0025> Je l'avais deviné à l'odeur environnante lorsque nous sommes entrées.
+// (chris)
+<0026> Le problème, c'est qu'on n'arrive pas à satisfaire autant de clients. Chef est excellent, mais il est tout seul en cuisine ! Même pour lui, c'est impossible d'en faire autant...
+// (chuu)
+<0027> Je vois... Et pourtant, vous avez quand même essayé de nous le vendre ?
+// (chris)
+<0028> Héhé, 'fallait bien essayer !
+// (haruka)
+<0029> J'adorerais pouvoir aider d'une façon ou d'une autre. Déjà que c'est un peu notre faute...
+// (popomi)
+<0030> Tant pis, on va devoir aller manger ailleurs. Popo espérait amener un doggybag à Mimi en rentrant...
+// (chuu)
+<0031> Oui, là, ça fait vraiment trop de monde pour moi... tout le monde nous regarde, en plus.
+// (kanata)
+<0032> Comme c'est mystérieux. C'est comme si l'une d'entre nous avait hurlé il y a deux minutes.
+// (chuu)
+<0033> Oh, la ferme. On va chercher un autre coin, c'est pas grave.
+// (chris)
+<0034> Attendez ! Vous êtes des habituées estimées... peut-être qu'on pourrait s'arranger ?
+// (poyo)
+<0035> Ça sonne un peu tordu, mais allez-y.
+// (chris)
+<0036> Vous vouliez un endroit tranquille où jouer, c'est ça ? Figurez-vous que nous avons une salle réservée aux employés. Vous pourriez vous y rendre, et en échange, vous aideriez un peu en cuisine ! Qu'en dites-vous ?
+// (popomi)
+<0037> Du travail non rémunéré, et une violation du code sanitaire ? Popo croit bien qu'aucune d'entre nous ne sait cuisiner, en plus.
+// (chris)
+<0038> Il ne s'agit pas de cuisiner ! Vous n'auriez qu'à assembler les ingrédients, et Chef s'occupera du reste tout seul.
+// (chuu)
+<0039> Ça reste du travail non rémunéré.
+// (chris)
+<0040> Jamais de la vie ! Je ne travaille jamais gratuitement, et il en va de même pour vous ! Je vous propose un buffet à volonté sur notre menu actuel, cadeau de la maison !
+// (kanata)
+<0041> Ça pourrait marcher. Pour une fois que Haru peut manger à sa faim sans se mettre dans le rouge...
+// (haruka)
+<0042> Si t'essaies de dire que je mange trop, t'es mal placée pour juger.
+// (popomi)
+<0043> Brrr... Popo a l'impression de faire un pacte avec le diable. Mais il faut bien quelqu'un pour soutenir la baraque, vu tous les nouveaux joueurs qui y viennent...
+// (poyo)
+<0044> Un travail à mi-temps contraire au réglement de l'école... C'est pas génial ?! Pas question de manquer une telle occase !
+// (haruka)
+<0045> Ah, mais c'est vrai ! On devrait pas demander une permission de l'école, d'abord...?
+// (kanata)
+<0046> T'en fais pas, Haru. Nous avons environ 85% de chance de parvenir à convaincre Mme. Kurie. Elle aime bien les travailleurs.
+// (poyo)
+<0047> Hé, on essaie d'aider une amie !\nC'est pas comme si on gagnait de l'argent !
+// (popomi)
+<0048> Popo présume que tu as surtout envie d'engloutir les "preuves".
+// (chuu)
+<0049> Bon, si Poyo en a envie, elle va forcément trouver un moyen de nous impliquer là-dedans... Autant accepter tout de suite.
+// (haruka)
+<0050> C'est une activité de club, alors ?
+// (popomi)
+<0051> Popo tentera de rassurer Mimi si elle pose des questions.
+// (kanata)
+<0052> Eh bien, j'ai l'impression que tout le monde est pour.
+// (chris)
+<0053> Gnihihi. Le Patron va sûrement me donner une augmentation. Bon, je vous trouve des tabliers, et on s'y met !
+// (chuu)
+<0054> Chris... dites-moi pas que vous allez nous faire travailler jusqu'à l'épuisement total.
+// (chris)
+<0055> Je vous fais découvrir le monde du travail avec un peu d'avance, c'est tout. Tant que vous êtes rémunérées, où est le problème ?
+// (chuu)
+<0056> À vous entendre, c'est presque flippant de vous voir sourire.
+// (chris)
+<0057> Si tu veux te plaindre, console-toi dans ta nourriture illimitée ! Allez, file ! Il y a des clients qui attendent !
+
+// intermission
+// (chuu)
+<0058> Pfiou... C'est enfin la pause. Ça rigole pas, la restauration.\nMaintenant que j'ai du temps, autant me promener dans le coin de d'habitude.
+// (chuu)
+<0059> Ah, la digue de la rivière. L'eau fait un bruit tellement doux... Et c'est toujours calme, par ici.
+// (renko)
+<0060> Comme tu dis.
+// (chuu)
+<0061> Renko ?! Mais qu'est-ce que tu fous au sol ? T'essaies de bronzer ?! J'ai failli te piétiner la tronche !
+// (renko)
+<0062> Yo, Chuu. Je chill. Enfin, j'essayais. Pourquoi tu marches les yeux fermés, aussi ?
+// (chuu)
+<0063> Hé, je réfléchis, c'est tout !!
+// (renko)
+<0064> Ouais, ouais. Mais bon... tu sais bien ce qui arrive quand les regards se croisent près de la digue.
+// (chuu)
+<0065> La baston ?
+// (renko)
+<0066> Tout juste. Alors ferme-la un peu, et laisse parler tes poings !
+// (chuu)
+<0067> Vas-y, alors ! Amène-toi !
+// (renko)
+<0068> Haaaah !
+// (chuu)
+<0069> Crève !
+// (renko)
+<0070> Toi d'abord !
+// (chuu)
+<0071> Ora !!!
+// (chuu)
+<0072> OUAIS ! Euh... d-désolée.
+// (renko)
+<0073> Argh... pff... T'en avais, des choses à dire, hein ?
+// (chuu)
+<0074> Le stress, sûrement. Mais t'es tombée trop facilement. J'ai à peine senti tes coups.
+// (renko)
+<0075> 'faut croire que j'suis pas dans le mood.
+// (chuu)
+<0076> C'est pas juste une question de "mood". Poyo t'aurait fichue au sol en 10 secondes.
+// (renko)
+<0077> Pft. Attention, commence pas non plus à me rabaisser. Sérieusement, par contre, tu devrais rejoindre les Poings de Fer. Tu serais reçue comme une reine.
+// (chuu)
+<0078> Ça va bien comme ça, merci. Et... je sais pourquoi t'as donné du mou ! T'as encore sauté des repas, hein ?!
+// (renko)
+<0079> Qui sait ?
+// (chuu)
+<0080> J'ai gagné, t'as perdu. Réponds à ma question !
+// (renko)
+<0081> ...Oui, j'ai sauté quelques repas, ces derniers temps.
+// (chuu)
+<0082> Et ?
+// (renko)
+<0083> ...Pas impossible que j'aie sauté des p'tits-dej'.
+// (chuu)
+<0084> Andouille ! Tu veux devenir anorexique ou quoi ?!
+// (renko)
+<0085> Hé, j'ai mieux à faire que bouffer, en ce moment.
+// (chuu)
+<0086> Tu te fiches de moi, là ? ...Tiens, mange ça, plutôt.
+// (renko)
+<0087> Tu te crois dans un zoo ? J'ai trop de fierté pour goûter à ta chiotte.
+// (chuu)
+<0088> Fierté, mon cul ! Si tu veux pas qu'on partage, va bosser comme moi, plutôt !
+// (renko)
+<0089> Hein ?
+// (chuu)
+<0090> Avec la bande, on planche au resto, maintenant. Et en échange, on mange gratis. Je peux leur parler de toi, ils embauchent encore.
+// (renko)
+<0091> Sans blague ? T'es vraiment une fouine, en fait.
+// (chuu)
+<0092> Oh, la ferme. Après, je te préviens, ce boulot, c'est pas des vacances.
+// (renko)
+<0093> Même moi, tu sais que j'ai pas peur de taffer. *grouille*
+// (chuu)
+<0094> Dis à ton ventre de se taire avant de frimer.\nTiens, prends un bout de mon repas. T'as perdu, c'est ton gage.
+// (renko)
+<0095> ...pft. Ok... J'ai changé d'avis, t'es trop généreuse pour les Poings de Fer.
+// (chuu)
+<0096> Et tu vas t'en plaindre ? Bon, ma pause est presque finie, j'y retourne. À plus.
+// (renko)
+<0097> Ok. ...Au plaisir, Chuu.
+
+// ending
+// (chris)
+<0098> Beau travail, tout le monde ! Chef dit qu'il peut se charger du reste !
+// (poyo)
+<0099> Pfiou ! Pas de tout repos, hein ?
+// (chuu)
+<0100> C'était pas simple... surtout pas quand Haru et Popo sont parties faire le service.
+// (chris)
+<0101> Navrée ! Le rush de fin était encore pire que ce que je pensais.
+// (haruka)
+<0102> J'ai vu que des gens passaient exprès pour voir LA 'Marie Poppo'.
+// (popomi)
+<0103> Après tout ce temps... Popo est ravie d'avoir gardé sa place dans la communauté.
+// (chris)
+<0104> L'effet est net, en tout cas. Les clients étaient même prêts à attendre plus longtemps juste pour se faire coacher.
+// (chuu)
+<0105> Attends, Popomi, tu aidais pas au service, alors ?
+// (haruka)
+<0106> Bon, c'est la mascotte, en même temps.
+// (popomi)
+<0107> En tant qu'icône du jeu, Popo est naturellement responsable d'aider les jeunes talents... et les prévenir des risques du jet de dés.
+// (chris)
+<0108> Il faut bien donner à chacun les tâches les plus appropriées.
+// (kanata)
+<0109> Toujours savoir s'adapter à chaque situation. Dans le jeu comme dans la vraie vie.
+// (poyo)
+<0110> C'est bien vrai, ça ! À y réfléchir, Chris doit être la meilleure là-dedans.
+// (chris)
+<0111> Hihi. Que dire de plus ? Je m'avise de contourner tout obstacle à mon paiement.
+// (chuu)
+<0112> Qu'une seule chose en tête... un peu comme toi, Poyo.
+// (chris)
+<0113> En parlant de paiement, vous pouvez rester au salon jusqu'à la fermeture ! Chef vous a laissé des gâteaux de côté.
+// (kanata)
+<0114> Rien de tel qu'une sucrerie bien méritée.
+// (haruka)
+<0115> C'est tellement de boulot à faire que je vais sûrement les savourer encore plus.
+// (chris)
+<0116> Et ceux-là ont en partie été faits par vous ! Régalez-vous, et merci pour tous vos efforts !
+// (chuu)
+<0117> Comment elle peut garder sa bonne humeur après une journée pareille ?
+// (poyo)
+<0118> Mmh ! C'est tellement bon de goûter à sa propre cuisine ! On peut dire que ça a porté ses fruits !
+// (haruka)
+<0119> Je crois que je reconnais celui-là... Oh ? Popomi, tu fais quoi ?
+// (popomi)
+<0120> Popo envoie une photo des gâteaux à Mimi.
+// (chuu)
+<0121> Dommage qu'elle ait pas pu venir. Encore son travail de présidente.
+// (popomi)
+<0122> Elle a répondu aussitôt. Avec un émoji qui pleure.
+// (haruka)
+<0123> On va en laisser un peu pour elle. Et pour Mme. Kurie aussi !
+// (poyo)
+<0124> Au fait, j'ai horreur de demander ça, mais qui va laisser sa place pour la première partie ? On est cinq, on va pas pouvoir toutes jouer.
+// (popomi)
+<0125> Allez-y sans problème. Popo comptait retourner aux tables, elle a toujours des débutants à entraîner !
+// (chris)
+<0126> C'est très respectable de laisser l'honneur à tes juniors. C'est comme le patron, il préfère toujours prendre le relai plutôt que de nous retirer nos pauses !
+// (kanata)
+<0127> Comme en haut, comme en bas.
+// (poyo)
+<0128> Dans ce cas, que la première partie commence !
+// (chris)
+<0129> Ça vous dérangerait si je jouais avec vous tout à l'heure ?
+// (poyo)
+<0130> Oh ! Ce serait super !
+// (haruka)
+<0131> Avec plaisir !
+// (chuu)
+<0132> Je suis sûre que vous feriez une joueuse hors pair.
+// (chris)
+<0133> Pas vraiment. Disons que j'ai appris les règles en regardant les clients jouer, et ça m'avait donné envie d'essayer.
+// (popomi)
+<0134> Popo observera votre carrière avec attention.
+// (poyo)
+<0135> Bon ! On a bien travaillé comme ça, maintenant, on va jouer comme il se doit !
+// (everyone)
+<0136> Oui !
+// (none)
+<0137> Un peu plus tard...
+// (renko)
+<0138> Enfin parties...
+// (chris)
+<0139> Tiens, c'est vous ! Vous vous êtes enfin décidée à entrer, après plusieurs heures à regarder le restaurant par la fenêtre ?
+// (renko)
+<0140> Hein, tu m'as vue ?
+// (chris)
+<0141> Je me disais que vous étiez trop nerveuse pour venir.
+// (renko)
+<0142> ...On peut dire ça. Ces filles voulaient clairement pas être dérangées, et... j'avais pas envie de m'imposer...
+// (chris)
+<0143> Maintenant que vous êtes là, quelle sera votre commande ?
+// (renko)
+<0144> En fait, on m'a dit que vous aviez besoin d'un coup de main, par rapport à Noël, et tout.
+// (chris)
+<0145> Oh, c'est vous, alors ? L'amie dont Chuu parlait ? Elle a vraiment des amies... surprenantes. Bon, voyons. Hm... Hmmm....
+// (renko)
+<0146> Ok, ok, j'ai compris. Pas la carrure pour gérer la clientèle. Tant pis.
+// (chris)
+<0147> Vous pouvez tendre le bras une minute ? Comme ça.
+// (renko)
+<0148> Euh, ok.
+// (chris)
+<0149> *appuie*
+// (renko)
+<0150> Hé, oh ! C'est ça qui te fait kiffer ?
+// (chris)
+<0151> Sacrés biceps ! Oui, je pense que votre aide ne serait pas de trop.
+// (renko)
+<0152> ...attends, vraiment ?
+// (chris)
+<0153> Bien sûr ! Avec ces muscles, vous n'aurez sûrement aucun mal à pétrir la pâte. Ça demande beaucoup d'efforts, il faut être costaud.
+// (renko)
+<0154> Pétrir la pâte... c'est sûrement faisable. Euh... vous me prenez ?
+// (chris)
+<0155> Tiens, voici ton tablier ! Va voir dans la cuisine au fond de la salle, Chef va t'apprendre les bases !
+// (renko)
+<0156> Quoi, 'faut que je porte ce truc à froufrous ? C'est complètement ridicule...
+// (chris)
+<0157> Pas de tablier, pas de boulot ! On appelle ça l'EPI, dans le milieu, et le Patron prend pas ça à la légère. Pas vrai, Patron ?
+// (master)
+<0158> ......
+// (renko)
+<0159> *gloups* Il fait froid dans le dos... Bon, c'est bon, je le mets, ce tablier ! Une force pareille, ça mérite le respect.
+// (chris)
+<0160> Superbe ! Maintenant que tu as ton uniforme, on va pouvoir parler argent...

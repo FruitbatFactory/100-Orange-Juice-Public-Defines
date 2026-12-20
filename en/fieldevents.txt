@@ -118,3 +118,11 @@ descr=Current field will change to another random one.\n\nFrequency: Every 6th c
 < FIELDEVENT_CLASHOFCAKES >
 name=Cakes
 descr=All players will receive a "Mio's False Cake" card.\n\nFrequency: Every 6th chapter.
+
+< FIELDEVENT_TRICKANDTREAT >
+name=Trick and Treat
+descr=All players will receive a Halloween candy.\n\nFrequency: Every 3rd chapter.
+
+< FIELDEVENT_INGREDIENTS >
+name=Dessert Time
+descr=All players will receive a "Funny Ingredient" card.\n\nFrequency: Every 4th chapter.

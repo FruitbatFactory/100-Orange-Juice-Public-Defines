@@ -52,4 +52,7 @@ Chocolate para as Sweet Gods
 < EVENTNAME_SUMMER2026 >
 Rivais Resplandecentes
 
+< EVENTNAME_WINTER2026 >
+Pânico no Pures
+
 [EOF]

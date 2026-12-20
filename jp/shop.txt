@@ -276,7 +276,7 @@ Star Baker Breaker
 過激ぽっぽ
 
 < SHOP_CRATE_LOOT_HOMEMARK >
-ホームパネルアイコン：
+ホームマスアイコン：
 
 < SHOP_CRATE_LOOT_POSE >
 ポーズ：

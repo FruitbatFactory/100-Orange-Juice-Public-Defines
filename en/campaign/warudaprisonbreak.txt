@@ -115,7 +115,7 @@
 <0036> I know much of cages and bars. They cannot contain my fell powers.
 
 // (mimyuuj)
-<0037> It ain't that. It's just... there's mandatory hard labour!
+<0037> It ain't that. It's just... there's mandatory hard labor!
 
 // (krilap)
 <0038> Ah.

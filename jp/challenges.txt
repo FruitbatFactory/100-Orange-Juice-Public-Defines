@@ -23,7 +23,7 @@
 バトルノルマでゲームに%d回勝利
 
 < CHALLENGE_GENERIC_PANELS >
-%dパネル移動
+%dマス移動
 
 < CHALLENGE_GENERIC_TRAPS >
 トラップを%d回セット

@@ -52,4 +52,7 @@ Chocolat des Déesses du Sucre
 < EVENTNAME_SUMMER2026 >
 Rivales Harmonieuses
 
+< EVENTNAME_WINTER2026 >
+Panique à Pures
+
 [EOF]

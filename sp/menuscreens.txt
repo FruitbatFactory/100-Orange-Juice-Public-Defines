@@ -420,7 +420,7 @@ Cuando estás llevando 500 chocolates, llévalos a una parada para evitar que lo
 ¡Los dulces en el mundo fueron salvados!\n(Al menos por ahora...)
 
 < PLAYMENU_EVENT_GAMESPLAYED >
-Partidas jugadas: %d
+Partidas jugadas: {}/{}
 
 < PLAYMENU_EVENT_BONUSITEMS >
 Cosméticos extra: %d/%d
@@ -1141,6 +1141,24 @@ Además, durante el evento, el modo de Trabajo en Equipo tiene una nueva opción
 < PLAYMENU_EVENT_RESPLENDENTRIVALS_INSTRUCTION_COMPLETE >
 ¡Felicidades! ¡Has alcanzado las expectativas de Rinse y conseguido su aprobación! Podrás seguir completando las tareas del evento para obtener Naranjas adicionales por cada desafío completado.
 
+< PLAYMENU_EVENT_PURESPANIC_INSTRUCTION_MAIN >
+¡Pánico en la cocina! ¡Ayuda a Chef con ingredientes artísticos!
+
+< PLAYMENU_EVENT_PURESPANIC_INSTRUCTION_01 >
+Podrás progresar en este evento al jugar en cualquier modo de juego con el nuevo evento activo.
+
+< PLAYMENU_EVENT_PURESPANIC_INSTRUCTION_02 >
+El evento añade un nuevo Evento de Campo a cada partida - ¡Hora del Postre! Cada 4 capítulos, todos los jugadores recibirán un Ingrediente aleatorio.
+
+< PLAYMENU_EVENT_PURESPANIC_INSTRUCTION_03 >
+La carta del Ingrediente podrá ser usada sin costo - ¡pero solo una vez que su condición para Activarse se haya completado! Usarla consumirá todas tus cartas de Ingredientes para que su poder pueda aumentar.
+
+< PLAYMENU_EVENT_PURESPANIC_INSTRUCTION_04 >
+¡Ayuda a Chef con los ingredientes junto con tus ayudantes para calmar la tormenta de clientes hambrientos en Pures! ¡Todas las contribuciones contarán hacia el progreso del evento!
+
+< PLAYMENU_EVENT_PURESPANIC_INSTRUCTION_COMPLETE >
+¡Has estado a la altura de las circunstancias! Tu trabajo te ha otorgado acceso a la sala de personal de Pures para practicar tus habilidades y comer deliciosas golosinas. Podrás seguir ayudando a Pures para poder comprar más cosas en la tienda.
+
 < PLAYMENU_EVENT_NEXT_GOAL >
 Próxima meta:
 
@@ -1521,6 +1539,78 @@ Selecciona un Poder de Maestro
 
 < PLAYMENU_200ORANGE_VOUCHER_ACQUIRE >
 ¡Has obtenido un cupón por 200 Naranjas{}! Ve a la sección de Misc. en la tienda para cambiarlo por 200 Naranjas.
+
+< MUSIC_ULTIMATE_WEAPON >
+Chica Arma Definitiva
+
+< MUSIC_ULTIMATE_WEAPON_INSTRUMENTAL >
+Chica Arma Definitiva (Instrumental)
+
+< MUSIC_ULTIMATE_WEAPON_SPECIAL >
+Chica Arma Definitiva (Pista Adicional)
+
+< MUSIC_PUDDING_POP >
+Pudín Pop
+
+< MUSIC_BAKER_BREAKER >
+Star Baker Breaker
+
+< EXPEDITE_TITLE_SCREEN>
+Acelerar Pantalla de Título
+
+< TITLE_SCREEN_SETTINGS > 
+Configuración de Título
+
+< TITLE_SCREEN_BG_MODE >
+Modo
+
+< TITLE_SCREEN_BG_MODE_RANDOM >
+Aleatorio
+
+< TITLE_SCREEN_BG_MODE_SELECT >
+Seleccionar
+
+< TITLE_SCREEN_BG_MODE_DEGRADE >
+Dégradé
+
+< TITLE_SCREEN_BG_MODE_SELECTED >
+Seleccionado
+
+< TITLE_SCREEN_BG_MODE_COLOR1 >
+Color 1
+
+< TITLE_SCREEN_BG_MODE_COLOR2 >
+Color 2
+
+< TITLE_SCREEN_BG_MODE_COLOR3 >
+Color 3
+
+< TITLE_SCREEN_BG_MODE_COLOR4 >
+Color 4
+
+< GAMEPLAY_UI >
+UI del Juego
+
+< GAMEPLAY_UI_HAND_FORMAT >
+Formato de Mano
+
+< GAMEPLAY_UI_HAND_FAN >
+Abanico
+
+< GAMEPLAY_UI_HAND_STRAIGHT >
+Estirado
+
+< GAMEPLAY_UI_HAND_VSHAPE >
+Forma de V
+
+< GAMEPLAY_UI_HAND_WAVE >
+Ondeado
+
+< GAMEPLAY_UI_HAND_USHAPE >
+Forma de U
+
+< MUTE_ON_SPEEDUP >
+Silenciar al Acelerar (Reduce las probabilidades de crasheo)
 
 
 [EOF]

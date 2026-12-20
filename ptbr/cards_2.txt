@@ -637,7 +637,7 @@ flavor="Gerente, me ajude!" ―Chris
 
 < CARD_HYPER_HALENA >
 name=Boa Jornada
-descr=Têm que ser desse jeito!\nPerca 5 Estrelas no começo de cada turno. Ignore painéis de Perda, armadilhas, e dano de carta de efeito. Este efeito é removido ao parar em seu próprio painel de Casa ou ao ter menos de 5 Estrelas.
+descr=Perca 5 Estrelas no começo de cada turno. Ignore painéis de Perda, armadilhas, e dano de carta de efeito. Este efeito é removido ao parar em seu próprio painel de Casa ou ao ter menos de 5 Estrelas.
 flavor="Agora, vamos indo." ―Halena
 
 < CARD_HYPER_COOK >
@@ -827,7 +827,7 @@ flavor="Você irá perceber que eu não sou tão fácil de derrotar." ―Rinse
 
 < CARD_HYPER_SUISHOU >
 name=Pose do Estilo Yukimura
-descr=Efeito de Estoque: Na próxima vez que você tomar dano defendendo em batalha, cancele tal dano e dê uma quantidade equivalente de dano na unidade que o causou. Este efeito é removido em nocaute.
+descr=Efeito de Estoque: Na próxima vez que você tomar dano defendendo em batalha, cancele tal dano e dê uma quantidade equivalente de dano na unidade que o causou. Se você falhar uma Evasiva, sofra nocaute. Este efeito é removido em nocaute.
 flavor="O Estilo Yukimura desvia todos os ataques." ―Suishou
 
 < CARD_HYPER_SUMMER2018_ATTACKER >
@@ -869,6 +869,50 @@ flavor="E-e volta direto para você!" ―Aru
 name=O Bolo Falso da Mio
 descr=Escolha uma das seguinte opções:\n- Coma para ganhar um efeito aleatório.\n- Jogue em um inimigo alvo para dar 1 de dano. (Se nenhum alvo estiver disponível, coma ao invés disso.)\nIgnore efeitos de unidade que pudessem impedir que esta carta fosse jogada.
 flavor="Mas que raios! Isso é nojento!" ―Tomomo
+
+< CARD_WINTER2026_INGREDIENT >
+name=Ingrediente Curioso
+descr=Não pode ser jogada nem removida à força da sua mão.##(Trigger: {}): Duração do Efeito: X Capítulos.\nGanhe +X ATK, DEF, e EVD, onde X é o número de cartas ativadas de Ingrediente Curioso em mãos. Descarte todas as cartas ativadas de Ingrediente Curioso. Não pode ser removida à força de sua mão. Ignore efeitos de unidade que poderiam impedir essa carta de ser jogada.
+flavor=
+
+< CARD_WINTER2026_INGREDIENT_TRIGGER_0 >
+Derrote uma unidade selvagem
+
+< CARD_WINTER2026_INGREDIENT_TRIGGER_1 >
+Jogue cartas{0}
+
+< CARD_WINTER2026_INGREDIENT_TRIGGER_2 >
+Pare em painéis de Bônus{0}
+
+< CARD_WINTER2026_INGREDIENT_TRIGGER_3 >
+Pare em painéis de Perda{0}
+
+< CARD_WINTER2026_INGREDIENT_TRIGGER_4 >
+Pare em painéis de Encontro{0}
+
+< CARD_WINTER2026_INGREDIENT_TRIGGER_5 >
+Pare em painéis de Compra{0}
+
+< CARD_WINTER2026_INGREDIENT_TRIGGER_6 >
+Pare em painéis de Teleporte{0}
+
+< CARD_WINTER2026_INGREDIENT_TRIGGER_7 >
+Pare em painéis de Casa{0}
+
+< CARD_WINTER2026_INGREDIENT_TRIGGER_8 >
+Cure HP{0}
+
+< CARD_WINTER2026_INGREDIENT_TRIGGER_9 >
+Tome dano{0}
+
+< CARD_WINTER2026_INGREDIENT_TRIGGER_10 >
+Descarte cartas{0}
+
+< CARD_WINTER2026_INGREDIENT_TRIGGER_11 >
+Jogue cartas de Boost ou Evento{0}
+
+< CARD_WINTER2026_INGREDIENT_TRIGGER_12 >
+Jogue cartas de Batalha ou de Armadilha{0}
 
 < CARD_CHAOS_ROOST >
 name=Galinheiro do Caos

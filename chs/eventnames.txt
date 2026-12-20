@@ -52,4 +52,7 @@
 < EVENTNAME_SUMMER2026 >
 绚烂竞争者
 
+< EVENTNAME_WINTER2026 >
+纯洁打工记
+
 [EOF]

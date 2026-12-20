@@ -29,7 +29,7 @@
 <0027> Você vai encontrar seu criador!
 <0028> Eu vou bater em você!
 <0029> Nugh!
-<0030> I seem to have taken a grazing blow.
+<0030> Parece que sofri um golpe de raspão.
 <0031> Essa dor irá me fazer...
 <0032> Gugah!
 <0033> Mas que brisa agradável.

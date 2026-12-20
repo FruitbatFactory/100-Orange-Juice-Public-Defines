@@ -106,7 +106,7 @@ flavor=「……好重。」—須玖莉\n「好清爽……」—瑪兒
 
 < CARD_TRAP_FLAMETHROWER >
 name=噴射火焰
-descr=倒下。\n在手牌有1張及以上時，則改為丟棄所有手牌。
+descr=倒下。\n在擁有至少1張手牌時，改為丟棄所有手牌。
 flavor=「呀——哈！」—朋克小混混
 
 < CARD_TRAP_TOYSTORE >
@@ -226,7 +226,7 @@ flavor=「才不是喜歡這種事呢。」—姬夢
 
 < CARD_HYPER_PEAT >
 name=湛藍烏鴉·再臨
-descr=這場戰鬥中ATK+X，DEF+X，EVD-X。\nX為手牌張數。
+descr=這場戰鬥中ATK和DEF+X，EVD-X。\nX為手牌張數。
 flavor=「做個了斷吧！」—彼特
 
 < CARD_HYPER_SORA >
@@ -246,7 +246,7 @@ flavor=「超能模式！」—QP
 
 < CARD_HYPER_TOMOMO >
 name=殺戮魔法
-descr=擊倒HP為上限及以上的所有角色。\n在下次復活骰時，REC減去除你自己以外的擊倒角色數。
+descr=擊倒HP達到或超過上限的所有角色。\n在下次復活骰時，REC減去除你自己以外的擊倒角色數。
 flavor=「消失吧。」—兔萌萌
 
 < CARD_HYPER_ARU >

@@ -118,3 +118,11 @@ descr=当前场地将随机切换为另一个场地。\n\n频率：每6轮
 < FIELDEVENT_CLASHOFCAKES >
 name=蛋糕
 descr=所有玩家获得一张「魅樱的假蛋糕」。\n\n频率：每6轮
+
+< FIELDEVENT_TRICKANDTREAT >
+name=拿糖又捣蛋
+descr=所有玩家获得一个万圣节糖果。\n\n频率：每3轮
+
+< FIELDEVENT_INGREDIENTS >
+name=甜点时间
+descr=所有玩家获得一张「奇怪的食材」。\n\n频率：每4轮

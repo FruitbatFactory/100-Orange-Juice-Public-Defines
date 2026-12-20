@@ -29,7 +29,7 @@ desc=Attribué aux joueurs faisant partie de Fruitbat Factory.
 artist=
 
 < PIN_CONTEST_WINNER >
-name=Gagnant du Concours
+name=Champion du Concours
 desc=Attribué aux joueurs ayant remporté un concours officiel.
 artist=Yulay Devlet
 
@@ -342,3 +342,68 @@ artist=Azurée
 name=Poméranius Volant
 desc=Attribué à celles et ceux qui jouent beaucoup Poméranius. Ça c'est un bon chien.
 artist=Coffgirl
+
+< PIN_FLYING_BOURBON >
+name=Bourbon Volant
+desc=Attribué à celles et ceux qui jouent beaucoup Bourbon. Battez-vous pour l'avenir !
+artist=Azurée
+
+< PIN_FLYING_GRAIN >
+name=Jorge Volant
+desc=Attribué à celles et ceux qui jouent beaucoup Jorge. Gare à son verdict !
+artist=Azurée
+
+< PIN_FLYING_POYO >
+name=Poyo Volante
+desc=Attribué à celles et ceux qui jouent beaucoup Poyo. C'est à son tour de briller !
+artist=Azurée
+
+< PIN_FLYING_CHUU >
+name=Chuu Volante
+desc=Attribué à celles et ceux qui jouent beaucoup Chuu. Elle se concentre un petit peu plus.
+artist=Azurée
+
+< PIN_FLYING_HARUKA >
+name=Haruka Volante
+desc=Attribué à celles et ceux qui jouent beaucoup Haruka. Ça va vous redonner la pêche !
+artist=Azurée
+
+< PIN_FLYING_KANATA >
+name=Kanata Volante
+desc=Attribué à celles et ceux qui jouent beaucoup Kanata. Du moins, peut-être...
+artist=Azurée
+
+< PIN_FLYING_POPOMI >
+name=Popomi Volante
+desc=Attribué à celles et ceux qui jouent beaucoup Popomi. Là-haut, elle ne risque pas de jeter les dés.
+artist=Azurée
+
+< PIN_FLYING_MIMOMO >
+name=Mimomo Volante
+desc=Attribué à celles et ceux qui jouent beaucoup Mimomo. Ce badge cache plus d'un tour dans son sac.
+artist=Azurée
+
+< PIN_FLYING_KURIE >
+name=Kurie Volante
+desc=Attribué à celles et ceux qui jouent beaucoup Kurie. Résilient comme un professeur.
+artist=Azurée
+
+< PIN_FLYING_RINSE >
+name=Rinse Volante
+desc=Attribué à celles et ceux qui jouent beaucoup Rinse. Un badge impétueux.
+artist=Azurée
+
+< PIN_FLYING_SUISHOU >
+name=Suishou Volante
+desc=Attribué à celles et ceux qui jouent beaucoup Suishou. À ne surtout pas abîmer, ce badge peut contre-attaquer !
+artist=Azurée
+
+< PIN_FLYING_HIMEMOONLIGHT >
+name=Hime (Clair de Lune) Volante
+desc=Attribué à celles et ceux qui jouent beaucoup Hime (Clair de Lune). Une danse éternelle sous la lumière de la lune.
+artist=Azurée
+
+< PIN_FLYING_FERNETNOBLE >
+name=Fernet (Noble) Volante
+desc=Attribué à celles et ceux qui jouent beaucoup Fernet (Noble). Un badge au cœur noble. Hmpf !
+artist=Azurée
